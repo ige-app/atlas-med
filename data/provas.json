@@ -675,8 +675,8 @@
     "ano": 2020,
     "titulo": "USP-SP 2020 — acesso direto (questões em fonte externa)",
     "url": "https://medprep.education/residencia-medica/usp/2020-usp-sp-acesso-direto-1",
-    "observacao": "Fonte secundária de treinamento; acesso integral depende de cadastro na plataforma. Caderno original em PDF não localizado. A sequência deve ser cotejada com a prova original antes de integrar ao resolvedor. A primeira questão verificada já está disponível no resolvedor.",
-    "status": "1 questão incorporada em redação editorial; demais aguardam conferência",
+    "observacao": "Caderno de ingresso 2020, aplicado em 15/11/2019. Numeração original difere de bancos comerciais. Gabarito de cópia, versão final ainda a confirmar.",
+    "status": "100 questões indexadas; 1 em texto editorial; 99 com leitura externa",
     "tipo": "referência"
   },
   {
@@ -768,5 +768,35 @@
     "observacao": "Referência externa de treino; cobertura e correspondência da numeração ainda não conferidas.",
     "status": "Referência catalogada; questões não importadas",
     "tipo": "referência"
+  },
+  {
+    "id": "usp-2020-caderno-original",
+    "instituicao": "USP",
+    "ano": 2020,
+    "titulo": "USP-SP 2020 — caderno original (cópia externa)",
+    "url": "https://www.passeidireto.com/arquivo/116042402/usp-sp-2020-prova-de-acesso-direto-residencia-medica",
+    "observacao": "Caderno de 15/11/2019; questões objetivas numeradas de 1 a 100. Material com direitos reservados; consultar na fonte.",
+    "status": "100 questões indexadas por tema",
+    "tipo": "caderno"
+  },
+  {
+    "id": "usp-2020-gabarito-caderno",
+    "instituicao": "USP",
+    "ano": 2020,
+    "titulo": "USP-SP 2020 — gabarito na ordem do caderno original",
+    "url": "https://es.passeidireto.com/arquivo/75905365/fmusp-2020-gabarito",
+    "observacao": "Cópia do documento de gabarito da FMUSP; confirmar versão definitiva. Não confundir com a ordem MedAlvo.",
+    "status": "100 letras associadas ao caderno; conferência final pendente",
+    "tipo": "gabarito"
+  },
+  {
+    "id": "usp-2020-resolucao-gran",
+    "instituicao": "USP",
+    "ano": 2020,
+    "titulo": "USP-SP 2020 — resolução comentada externa (Gran Questões)",
+    "url": "https://questoes.grancursosonline.com.br/prova/hospital-universitario-da-usp-sp-2019-usp-residencia-medica-areas-basicas-e-acesso-direto-2",
+    "observacao": "Prova de 2019 (ingresso 2020). Acesso aos comentários pode exigir conta; conferir número e enunciado.",
+    "status": "Fonte vinculada",
+    "tipo": "resolucao"
   }
 ]
