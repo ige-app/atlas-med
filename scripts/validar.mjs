@@ -43,7 +43,9 @@ for (const q of questions) {
   if (!q.enunciado || !Array.isArray(q.alternativas) || q.alternativas.length < 2) fail("questão: alternativas incompletas em " + q.id);
   if (!["A", "B", "C", "D", "E", "ANULADA"].includes(q.gabarito)) fail("questão: gabarito inválido em " + q.id);
   if (!q.fonte_url) fail("questão: falta fonte em " + q.id);
-  if (q.reproducao_autorizada !== true) fail("questão: publicação integral sem autorização documentada em " + q.id);
+  if (q.formato==="adaptacao_editorial") {
+    if(q.conteudo_reproduzido!==false||q.reproducao_autorizada!==false||!q.comentario||!q.subtema||!/^https:\/\//.test(q.gabarito_url||"")||q.alternativas.length<4||q.alternativas.length>5)fail("Adaptação editorial incompleta: "+q.id);
+  } else if (q.reproducao_autorizada !== true) fail("questão: publicação integral sem autorização documentada em " + q.id);
 }
 
 const enamed2025=indices.filter(q=>q.instituicao==="ENAMED"&&q.ano===2025&&q.caderno==="Caderno 01");
@@ -263,5 +265,5 @@ if (errors.length) {
 } else {
   const archiveCount = Object.values(archivedUsp).reduce((total, exam) => total + exam.questoes.length, 0);
   const legacyCount = indices.filter(q => q.instituicao === "USP" && q.ano === 2024).length;
-  console.log("Dados válidos:", sources.length, "fontes,", seen.size + archiveCount - legacyCount + archivedResidency.reduce((total, exam)=>total+exam.questoes.length,0) + olderExams.reduce((total, exam)=>total+exam.questoes.length,0), "questões indexadas,", questions.length, "questões com texto autorizado.");
+  console.log("Dados válidos:", sources.length, "fontes,", seen.size + archiveCount - legacyCount + archivedResidency.reduce((total, exam)=>total+exam.questoes.length,0) + olderExams.reduce((total, exam)=>total+exam.questoes.length,0), "questões indexadas,", questions.filter(q=>q.reproducao_autorizada===true).length, "questões com texto autorizado;", questions.filter(q=>q.formato==="adaptacao_editorial").length, "adaptações editoriais.");
 }
