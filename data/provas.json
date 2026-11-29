@@ -673,9 +673,9 @@
     "id": "usp-2020-referencia",
     "instituicao": "USP",
     "ano": 2020,
-    "titulo": "USP-SP 2020 — acesso direto (referência histórica)",
-    "url": "https://sanarmed.com/questoes-de-concursos/prova/usp-sp/2020/",
-    "observacao": "Fonte secundária com questões da FMUSP. Não corresponde a um caderno integral verificado; falta localizar PDF completo e gabarito definitivo da edição.",
+    "titulo": "USP-SP 2020 — acesso direto (questões em fonte externa)",
+    "url": "https://medprep.education/residencia-medica/usp/2020-usp-sp-acesso-direto-1",
+    "observacao": "Fonte secundária de treinamento; acesso integral depende de cadastro na plataforma. Caderno original em PDF não localizado. A sequência deve ser cotejada com a prova original antes de integrar ao resolvedor.",
     "status": "Referência catalogada; questões não importadas",
     "tipo": "referência"
   },
@@ -683,9 +683,9 @@
     "id": "unifesp-2020-referencia",
     "instituicao": "UNIFESP",
     "ano": 2020,
-    "titulo": "UNIFESP 2020 — acesso direto (referência histórica)",
+    "titulo": "UNIFESP EPM 2020 — acesso direto (questões em fonte externa)",
     "url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1",
-    "observacao": "Fonte secundária com questões e gabaritos. Falta localizar o caderno integral e conferir a sequência e o gabarito oficial antes de importar.",
+    "observacao": "Fonte secundária de treinamento; acesso integral depende de cadastro na plataforma. Caderno original em PDF não localizado. A sequência deve ser cotejada com a prova original antes de integrar ao resolvedor.",
     "status": "Referência catalogada; questões não importadas",
     "tipo": "referência"
   },
@@ -696,6 +696,76 @@
     "titulo": "UNESP FMB 2022 — referência complementar de acesso direto",
     "url": "https://medprep.education/residencia-medica/unesp/2022-acesso-direto-1",
     "observacao": "Fonte secundária com 99 questões disponíveis para treino. O portal oficial Vunesp FMHO2101 requer identificação para provas e gabaritos. Falta caderno integral e conferência da versão de gabarito.",
+    "status": "Referência catalogada; questões não importadas",
+    "tipo": "referência"
+  },
+  {
+    "id": "usp-2020-gabarito-referencia",
+    "instituicao": "USP",
+    "ano": 2020,
+    "titulo": "USP-SP 2020 — referência de gabarito",
+    "url": "https://medalvo.com.br/gabarito/usp-sp-2020/",
+    "observacao": "MedAlvo atribui 98 respostas ao gabarito definitivo da banca. Questões 26 e 45 estão fora da base; não inferir anulação. Documento oficial e numeração do caderno ainda não conferidos.",
+    "status": "98/100 respostas localizadas em fonte secundária; não integradas",
+    "tipo": "gabarito"
+  },
+  {
+    "id": "usp-2020-fonte-alternativa",
+    "instituicao": "USP",
+    "ano": 2020,
+    "titulo": "USP-SP 2020 — fonte alternativa de questões",
+    "url": "https://sanarmed.com/questoes-de-concursos/prova/usp-sp/2020/",
+    "observacao": "Referência externa de treino; cobertura e correspondência da numeração ainda não conferidas.",
+    "status": "Referência catalogada; questões não importadas",
+    "tipo": "referência"
+  },
+  {
+    "id": "unesp-2020-referencia",
+    "instituicao": "UNESP",
+    "ano": 2020,
+    "titulo": "UNESP FMB 2020 — acesso direto (questões em fonte externa)",
+    "url": "https://medprep.education/residencia-medica/unesp/2020-acesso-direto-1",
+    "observacao": "Fonte secundária de treinamento; acesso integral depende de cadastro na plataforma. Caderno original em PDF não localizado. A sequência deve ser cotejada com a prova original antes de integrar ao resolvedor.",
+    "status": "Referência catalogada; questões não importadas",
+    "tipo": "referência"
+  },
+  {
+    "id": "unesp-2020-gabarito-referencia",
+    "instituicao": "UNESP",
+    "ano": 2020,
+    "titulo": "UNESP FMB 2020 — referência de gabarito",
+    "url": "https://medalvo.com.br/gabarito/fmb-2020/",
+    "observacao": "MedAlvo atribui 99 respostas ao gabarito definitivo da banca. Questões 77 estão fora da base; não inferir anulação. Documento oficial e numeração do caderno ainda não conferidos.",
+    "status": "99/100 respostas localizadas em fonte secundária; não integradas",
+    "tipo": "gabarito"
+  },
+  {
+    "id": "unesp-2020-fonte-alternativa",
+    "instituicao": "UNESP",
+    "ano": 2020,
+    "titulo": "UNESP FMB 2020 — fonte alternativa de questões",
+    "url": "https://sanarmed.com/questoes-de-concursos/prova/unesp/2020/",
+    "observacao": "Referência externa de treino; cobertura e correspondência da numeração ainda não conferidas.",
+    "status": "Referência catalogada; questões não importadas",
+    "tipo": "referência"
+  },
+  {
+    "id": "unifesp-2020-gabarito-referencia",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "titulo": "UNIFESP EPM 2020 — referência de gabarito",
+    "url": "https://medalvo.com.br/gabarito/unifesp-2020/",
+    "observacao": "MedAlvo atribui 96 respostas ao gabarito definitivo da banca. Questões 8, 37, 79 e 90 estão fora da base; não inferir anulação. Documento oficial e numeração do caderno ainda não conferidos.",
+    "status": "96/100 respostas localizadas em fonte secundária; não integradas",
+    "tipo": "gabarito"
+  },
+  {
+    "id": "unifesp-2020-fonte-alternativa",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "titulo": "UNIFESP EPM 2020 — fonte alternativa de questões",
+    "url": "https://medgem.com.br/provas/unifesp_2020_r1_acesso_direto",
+    "observacao": "Referência externa de treino; cobertura e correspondência da numeração ainda não conferidas.",
     "status": "Referência catalogada; questões não importadas",
     "tipo": "referência"
   }
