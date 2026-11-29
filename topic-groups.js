@@ -2,6 +2,7 @@
 
 // Match clinical concepts on the existing subject labels, keeping the original labels as subtopics.
 const groupedTopics = [
+ ["Síndrome de Guillain-Barré", /guillain[\s-]*barre|polirradiculoneuropatia inflamatoria aguda|polirradiculoneurite desmielinizante aguda/],
  ["Ceratite", /\b(?:ceratites?|queratites?)\b/],
  ["Glaucoma", /\bglaucomas?\b/],
  ["Vias lacrimais", /obstrucao.*(?:via lacrimal|ducto nasolacrimal)/],
