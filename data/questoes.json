@@ -1,1 +1,84 @@
-[]
+[
+  {
+    "id": "usp-2020-ad-q002",
+    "instituicao": "USP",
+    "ano": 2020,
+    "numero": 2,
+    "caderno": "Acesso direto · numeração da fonte secundária",
+    "modulo": "Neonatologia",
+    "tema": "Paralisia braquial obstétrica",
+    "subtema": "Lesão superior do plexo braquial e reabilitação",
+    "enunciado": "Após nascimento vaginal a termo, um neonato apresenta Moro assimétrico e fraqueza do braço direito, mantido junto ao tronco, rodado para dentro, com cotovelo estendido e antebraço pronado. Qual é a abordagem inicial mais adequada entre as opções?",
+    "alternativas": [
+      "Investigar inicialmente por ultrassom cerebral pela fontanela.",
+      "Apenas acompanhar, sem intervenção motora.",
+      "Manter o braço imobilizado como tratamento principal.",
+      "Iniciar reabilitação motora orientada."
+    ],
+    "gabarito": "D",
+    "comentario": "O padrão sugere lesão superior do plexo braquial (C5–C6), conhecida como paralisia de Erb. Deve-se examinar também clavícula, úmero e função distal, excluir lesões associadas e orientar mobilização suave conforme avaliação. A fisioterapia e o seguimento especializado ajudam a preservar amplitude e acompanhar recuperação. Ultrassom craniano não é exame de escolha para a lesão periférica. A conduta pode variar se houver fratura ou outra lesão concomitante.",
+    "fonte_url": "https://medalvo.com.br/gabarito/usp-sp-2020/#questao-comentada",
+    "gabarito_url": "https://medalvo.com.br/gabarito/usp-sp-2020/",
+    "formato": "adaptacao_editorial",
+    "reproducao_autorizada": false,
+    "conteudo_reproduzido": false,
+    "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
+    "status_classificacao": "Classificada pelo enunciado conferido",
+    "resumo": "Paralisia braquial obstétrica"
+  },
+  {
+    "id": "unesp-2020-ad-q001",
+    "instituicao": "UNESP",
+    "ano": 2020,
+    "numero": 1,
+    "caderno": "Acesso direto · numeração da fonte secundária",
+    "modulo": "Infectologia",
+    "tema": "Dengue",
+    "subtema": "Viremia, imunidade e fatores de gravidade",
+    "enunciado": "A respeito da infecção pelo vírus da dengue, identifique a afirmação compatível com sua história natural.",
+    "alternativas": [
+      "Características individuais não interferem na chance de evolução grave.",
+      "Somente a primeira infecção produz proteção duradoura contra o sorotipo responsável.",
+      "O quadro hemorrágico com choque é a apresentação predominante.",
+      "A circulação viral no sangue pode começar antes do início da febre."
+    ],
+    "gabarito": "D",
+    "comentario": "A viremia pode preceder os sintomas, de modo que a transmissão ao mosquito pode ocorrer antes de o paciente reconhecer a doença. A proteção duradoura é específica para o sorotipo infectante; proteção cruzada não é permanente. A maioria dos casos não evolui para choque. Infecções subsequentes por outros sorotipos e fatores do hospedeiro podem aumentar o risco de gravidade. Na prática, observe sinais de alarme sobretudo na defervescência.",
+    "fonte_url": "https://medalvo.com.br/gabarito/fmb-2020/",
+    "gabarito_url": "https://medalvo.com.br/gabarito/fmb-2020/",
+    "formato": "adaptacao_editorial",
+    "reproducao_autorizada": false,
+    "conteudo_reproduzido": false,
+    "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
+    "status_classificacao": "Classificada pelo enunciado conferido",
+    "resumo": "Dengue"
+  },
+  {
+    "id": "unifesp-2020-ad-q001",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "numero": 1,
+    "caderno": "Acesso direto · numeração MedAlvo (diferente do caderno de Dermatologia)",
+    "modulo": "Saúde Coletiva",
+    "tema": "Estudos epidemiológicos",
+    "subtema": "Prevalência e incidência",
+    "enunciado": "Em um grupo de cem pessoas admitidas com colecistite aguda, são feitas hemoculturas seriadas durante a avaliação inicial para identificar bacteremia. Não há acompanhamento de indivíduos inicialmente livres de bacteremia. Qual medida é obtida nesse desenho?",
+    "alternativas": [
+      "Taxa de casos novos de bacteremia entre pacientes com colecistite.",
+      "Correlação quantitativa entre as duas condições.",
+      "Frequência proporcional de bacteremia entre os pacientes com colecistite avaliados.",
+      "Frequência proporcional de colecistite entre todos os indivíduos com bacteremia.",
+      "Taxa de casos novos de colecistite entre indivíduos com bacteremia."
+    ],
+    "gabarito": "C",
+    "comentario": "O delineamento investiga a presença do desfecho na avaliação inicial. O denominador é o conjunto de pacientes com colecistite e o numerador corresponde aos que apresentam bacteremia detectada. Isso estima prevalência no grupo, não incidência, que exige identificar novos eventos em uma população sob risco durante intervalo de observação. Não se deve inverter o denominador.",
+    "fonte_url": "https://medalvo.com.br/gabarito/unifesp-2020/",
+    "gabarito_url": "https://medalvo.com.br/gabarito/unifesp-2020/",
+    "formato": "adaptacao_editorial",
+    "reproducao_autorizada": false,
+    "conteudo_reproduzido": false,
+    "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
+    "status_classificacao": "Classificada pelo enunciado conferido",
+    "resumo": "Estudos epidemiológicos"
+  }
+]
