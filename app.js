@@ -576,7 +576,7 @@ function drawPdf(){
  const selected=sources.find(x=>x.id===readerSource)||sources[0];
  const viewLink=selected.url+(selected.page?"#page="+encodeURIComponent(selected.page)+"&zoom=110":"");
  const controls=sources.map(x=>'<button class="reader-tab '+(selected.id===x.id?"active":"")+'" data-reader-source="'+safe(x.id)+'">'+safe(x.name)+'</button>').join("");
- const canTranscribe=Boolean(transcriptCadernos[q.instituicao+" "+q.ano]);
+ const canTranscribe=hasPdfTranscript(q);
  const withOptions=Boolean(Array.isArray(q.alternativas_parafraseadas)&&q.alternativas_parafraseadas.length===n);
  const buttons=Array.from({length:n},(_,i)=>{
    const letter="ABCDE"[i],state=answered?(answerMatches(q,letter)?"correct":letter===p.answer?"wrong":""):(pdfChoice===letter?"chosen":"");
