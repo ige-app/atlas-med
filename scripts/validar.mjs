@@ -232,6 +232,18 @@ for (const [id, entry] of Object.entries(classification)) {
       !Number.isInteger(entry[2]) || entry[2] < 1) fail("Classificação inválida: " + id);
 }
 if (pendingClassification.size) fail("Questões sem classificação: " + [...pendingClassification].join(", "));
+const expectedOlderExams=new Set(["USP 2021","USP 2022","UNESP 2021","UNIFESP 2021","UNIFESP 2022"]);
+for(const exam of olderExams){
+ const edition=exam.instituicao+" "+exam.ano;
+ if(!expectedOlderExams.delete(edition))fail("Caderno histórico inesperado ou duplicado: "+edition);
+ for(const [i,[page]] of exam.questoes.entries()){
+  const questionId=exam.instituicao.toLowerCase()+"-"+exam.ano+"-ad-q"+String(i+1).padStart(3,"0");
+  const entry=classification[questionId];
+  if(!entry||entry[0]===pendingModule)fail("Classificação histórica ausente: "+questionId);
+  else if(entry[2]!==page)fail("Página da classificação histórica diverge do índice: "+questionId);
+ }
+}
+if(expectedOlderExams.size)fail("Cadernos históricos ausentes: "+[...expectedOlderExams].join(", "));
 const olderIds=new Set();
 for(const exam of olderExams){
  const id=exam.instituicao+" "+exam.ano;
