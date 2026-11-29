@@ -1,6 +1,45 @@
 "use strict";
 
 const topicReviewLessons = {
+  "Síndrome de Guillain-Barré": {
+  "overview": "Polirradiculoneuropatia imunomediada aguda, com variantes desmielinizantes e axonais.",
+  "points": [
+    [
+      "Fundamentos e fisiopatologia",
+      "Raízes e nervos periféricos integram o arco reflexo. Resposta imune pós-infecciosa, por vezes por mimetismo molecular, lesa mielina ou axônios e reduz a condução."
+    ],
+    [
+      "Clínica",
+      "Fraqueza progressiva bilateral, frequentemente ascendente, hiporreflexia ou arreflexia, parestesias, dor, possível paresia facial, disfagia e disautonomia. Nadir em até quatro semanas na apresentação típica."
+    ],
+    [
+      "Diagnóstico",
+      "Clínico, apoiado por líquor com proteína elevada e poucas células e eletroneuromiografia. Ambos podem ser normais inicialmente. Pleocitose importante exige investigação alternativa."
+    ],
+    [
+      "Diferenciais",
+      "Mielite transversa, compressão medular, miastenia, botulismo, hipocalemia e polineuropatia desmielinizante inflamatória crônica de início agudo."
+    ],
+    [
+      "Conduta e segurança",
+      "Internação, avaliação seriada de força, deglutição, capacidade vital e função autonômica; considerar UTI diante de progressão rápida, disfunção bulbar ou respiratória. Imunoterapia específica conforme gravidade e janela temporal; reabilitação e prevenção de complicações. Consultar protocolos para seleção e posologia."
+    ],
+    [
+      "Pontos de prova",
+      "Diferenciar primeiro e segundo neurônio motor. Saturação normal não exclui insuficiência ventilatória iminente. Não aguardar confirmação laboratorial para manejar casos graves. Progressão além de oito semanas sugere reconsiderar o diagnóstico."
+    ]
+  ],
+  "sources": [
+    [
+      "Ministério da Saúde — PCDT 2020, anexo alterado em 2022, página atualizada em 2025",
+      "https://www.gov.br/saude/pt-br/assuntos/pcdt/s/sindrome-de-guillain-barre/view"
+    ],
+    [
+      "EAN/PNS — diretriz 2023",
+      "https://doi.org/10.1111/ene.16073"
+    ]
+  ]
+},
   "Estenose aórtica": {
   "overview": "Valvopatia obstrutiva da via de saída do ventrículo esquerdo, geralmente por calcificação degenerativa, valva bicúspide ou doença reumática.",
   "points": [
