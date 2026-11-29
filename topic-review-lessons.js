@@ -886,6 +886,14 @@ const topicReviewLessons = {
       "Tratamento precoce conforme idade gestacional e probabilidade de infecção fetal. Espiramicina reduz risco de transmissão; sulfadiazina, pirimetamina e ácido folínico constituem esquema com ação fetal. Evitar pirimetamina no primeiro trimestre; monitorar hemograma no esquema tríplice. Seguir fluxogramas nacionais para decisão e encaminhamento ao alto risco."
     ],
     [
+      "Questão 75 NIEPAEM 2026.1 — correção",
+      "Gestante com 10 semanas (primeiro trimestre), IgG e IgM reagentes: gabarito D — iniciar espiramicina imediatamente e solicitar avidez da IgG, preferencialmente na mesma amostra. A: cordocentese não é exame de escolha; B: clindamicina+sulfadiazina não é esquema de primeira linha; C: sulfadiazina+pirimetamina não é esquema inicial recomendado nesta idade gestacional. A quantidade de IgG não deve ser comparada diretamente à IgM para datar a infecção."
+    ],
+    [
+      "Avidez, rastreamento e investigação fetal",
+      "Alta avidez até 16 semanas, conforme técnica, favorece infecção anterior à gravidez; baixa avidez não confirma infecção recente e pode persistir por meses. Suscetíveis (IgG e IgM negativos) requerem prevenção e sorologia seriada durante o pré-natal, conforme protocolo local, não amniocenteses repetidas de rotina. PCR para T. gondii no líquido amniótico é indicado seletivamente a partir de 18 semanas e pelo menos 4 semanas após provável infecção materna; em geral realiza-se uma coleta quando indicada, repetição somente por decisão especializada em situações particulares. PCR negativo não exclui infecção fetal; acompanhamento ultrassonográfico e avaliação neonatal continuam indicados. Gestação a termo começa com 37 semanas; termo completo 39+0 a 40+6."
+    ],
+    [
       "Pontos de prova",
       "Não confundir ácido folínico com ácido fólico; não interpretar IgM isoladamente como confirmação. Notificar casos suspeitos e avaliar recém-nascido exposto. Soronegativas necessitam prevenção e repetição periódica da sorologia."
     ]
