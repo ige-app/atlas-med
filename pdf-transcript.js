@@ -96,7 +96,45 @@ const transcriptCadernos = {
   "UNIFESP 2026": "30b2bfa2e1b2e27b464e650c0f45a33fcf16a9891a90333e4797df75124b391a",
 };
 
+
+ // Earlier Medway cadernos use a single column and numbered headings.
+ // Only the exact catalogued remote source is eligible. Local copies remain
+ // PDF-only until a trusted SHA-256 is available.
+const transcriptRemoteCadernos = {
+  "UNIFESP 2021": {url:"https://storage.googleapis.com/imgs.medway.com.br/2020/12/5c08de9b-prova-residencia-medica-unifesp-com-gabarito-2021.pdf",pages:47,last:35,count:100},
+  "UNIFESP 2022": {url:"https://site-medway.s3.sa-east-1.amazonaws.com/wp-content/uploads/sites/5/2026/06/09145959/UNIFESP-2022-r1.pdf",pages:40,last:38,count:100},
+  "USP 2021": {url:"https://storage.googleapis.com/imgs.medway.com.br/2021/02/be9c10f8-prova-residencia-medica-gabarito-usp-sp-2021.pdf",pages:86,last:73,count:120},
+};
+function remoteTranscriptEdition(q) {
+  const entry=transcriptRemoteCadernos[q.instituicao+" "+q.ano];
+  return entry && q.pdf_url===entry.url ? entry : null;
+}
+function hasPdfTranscript(q) {
+  return Boolean(transcriptCadernos[q.instituicao+" "+q.ano] || remoteTranscriptEdition(q));
+}
+function readMedwayArchiveText(pages,count) {
+  const whole=pages.map(page=>page.items.filter(item=>typeof item.str==="string"&&item.transform[5]>30)
+    .map(item=>item.str+(item.hasEOL?"\n":" ")).join("")
+    .replace(/^[ \t]*(?:Medway\s*[-–].*|(?:UNIFESP|USP SP)\s+20\d{2}\s*[-–]\s*Objetiva[^\n]*|Páginas?\s+\d+\s*\/\s*\d+)[ \t]*$/gmi,"")).join("\n");
+  const markers=[...whole.matchAll(/^[ \t]*QUESTÃO[ \t]+(\d{1,3})[ \t]*\.[ \t]*/gmi)];
+  if(markers.length!==count || markers.some((m,i)=>Number(m[1])!==i+1)) throw new Error("Numeração divergente");
+  const result={};
+  for(const [i,m] of markers.entries()){
+    const block=whole.slice(m.index+m[0].length,markers[i+1]?.index).trim();
+    const options=[...block.matchAll(/^[ \t]*([A-D])\.[ \t]*/gm)];
+    if(!options.length)continue;
+    const statement=block.slice(0,options[0].index).trim();
+    if(!statement)continue;
+    const complete=options.map(o=>o[1]).join("")==="ABCD";
+    const values=complete?options.map((o,j)=>block.slice(o.index+o[0].length,options[j+1]?.index).trim()):[];
+    result[i+1]={statement,context:"",options:values.every(v=>v.length>0)?values:[]};
+  }
+  return result;
+}
+
 function pdfTranscriptFields(question) {
+  const remote=remoteTranscriptEdition(question);
+  if(remote) return ' data-transcript-bank="MEDWAY-ARCHIVE" data-transcript-count="'+remote.count+'" data-transcript-number="'+safe(question.numero)+'" data-transcript-remote-only="true" data-transcript-pages="'+remote.pages+'" data-transcript-last="'+remote.last+'"';
   const hash=transcriptCadernos[question.instituicao+" "+question.ano];
   if(!hash) return "";
   const count=question.instituicao==="USP"?120:100;
@@ -112,6 +150,7 @@ const pdfTranscriptBox = '<section class="pdf-transcript" hidden>'+
   '<ol type="A" hidden><li></li><li></li><li></li><li></li></ol></section>';
 
 async function pdfMatchesCaderno(reader, bytes) {
+  if(reader.dataset.transcriptRemoteOnly) return false;
   if(!reader.dataset.transcriptHash) return true;
   const digest=await crypto.subtle.digest("SHA-256",bytes);
   return Array.from(new Uint8Array(digest),byte=>byte.toString(16).padStart(2,"0")).join("")===reader.dataset.transcriptHash;
@@ -124,17 +163,20 @@ async function preparePdfTranscript(reader, doc, matchesCaderno) {
   status.textContent="Lendo enunciado e alternativas…";
   try {
     if(!matchesCaderno) {
-      status.textContent="Para transcrever, selecione o PDF exato do link do caderno desta prova.";
+      status.textContent=reader.dataset.transcriptRemoteOnly?"Nesta edição, a leitura em texto exige o PDF do link cadastrado. O arquivo local continua disponível para visualização.":"Para transcrever, selecione o PDF exato do link do caderno desta prova.";
       return;
     }
+    const remote=bank==="MEDWAY-ARCHIVE";
+    if(remote && (doc.numPages!==Number(reader.dataset.transcriptPages) || !Object.values(transcriptRemoteCadernos).some(entry=>entry.url===reader.dataset.pdfUrl && entry.pages===doc.numPages && entry.last===Number(reader.dataset.transcriptLast) && entry.count===Number(reader.dataset.transcriptCount)))) throw new Error("Caderno divergente");
     const pages=[];
-    for(let number=1;number<=doc.numPages;number++){
+    const last=remote?Number(reader.dataset.transcriptLast):doc.numPages;
+    for(let number=1;number<=last;number++){
       if(!reader.isConnected) return;
       const page=await doc.getPage(number);
       pages.push(await page.getTextContent());
       page.cleanup();
     }
-    const entries=readQuestionText(pages,bank,Number(reader.dataset.transcriptCount));
+    const entries=remote?readMedwayArchiveText(pages,Number(reader.dataset.transcriptCount)):readQuestionText(pages,bank,Number(reader.dataset.transcriptCount));
     downloadedTranscripts.set(reader.dataset.pdfUrl,entries);
     if(reader.isConnected) showPdfTranscript(reader);
   } catch {
