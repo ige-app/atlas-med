@@ -1,6 +1,22 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Anemia megaloblástica": {
+  overview:"A deficiência de vitamina B12 ou folato prejudica a síntese de DNA, ocasionando macro-ovalócitos, neutrófilos hipersegmentados e eritropoiese ineficaz. A deficiência de B12 também pode provocar alterações neurológicas e pancitopenia.",
+  points:[
+   ["Fundamentos e diagnóstico","VCM acima de 100 fL indica macrocitose, mas nem toda anemia macrocítica é megaloblástica. Investigue B12, folato, ferritina, reticulócitos, ácido metilmalônico, homocisteína e fatores de risco conforme avaliação. Ferro e B12 podem estar ambos deficientes, mascarando o VCM."],
+   ["Fisiopatologia e LDH","A síntese de DNA comprometida causa assincronia nuclear-citoplasmática e morte de precursores dentro da medula. Podem ocorrer leucopenia e plaquetopenia. LDH e bilirrubina indireta elevadas podem refletir destruição intramedular, mesmo com reticulócitos baixos."],
+   ["Neurologia","Deficiência de B12 pode lesar cordões posteriores (perda de propriocepção e vibração, Romberg positivo e ataxia sensitiva), tratos corticoespinais (espasticidade, hiperreflexia e Babinski) e nervos periféricos (parestesias e hiporreflexia). Os sinais neurológicos podem ocorrer sem anemia."],
+   ["Diferenciais","Considere anemia ferropriva, hipotireoidismo, doença hepática, alcoolismo, reticulocitose e síndrome mielodisplásica. Esta última é uma neoplasia clonal da medula com hematopoiese ineficaz, citopenias e displasia; é mais comum em idosos e requer investigação especializada após excluir causas reversíveis."],
+   ["Tratamento","Na deficiência grave de B12 com possível acometimento neurológico, prefira reposição inicial intramuscular (por exemplo hidroxocobalamina 1.000 mcg em dias alternados, seguida de esquema de manutenção individualizado). Reposição oral de alta dose é possível em casos selecionados, mas não é a melhor opção inicial diante de sintomas neurológicos importantes. Nunca usar folato isolado se deficiência de B12 não foi excluída."],
+   ["Questão 95 NIEPAEM 2026.1","Paciente de 12 anos com Hb 7,8 g/dL, VCM 112 fL, leucopenia, plaquetas 58.000/µL, neutrófilos hipersegmentados e hiporreflexia. Gabarito C: hidroxocobalamina intramuscular. Em casos graves, Hb acima de 7 não torna a anemia leve; a escolha da via deve considerar gravidade, manifestações neurológicas e absorção."]
+  ],
+  sources:[
+   ["Merck Manual — Anemia megaloblástica","https://www.merckmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias"],
+   ["NICE NG239 (2024) — deficiência de B12, aplicável diretamente a maiores de 16 anos","https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"],
+   ["Revisão clínica de reposição de B12 (2024)","https://doi.org/10.1177/03795721241229500"]
+  ]
+ },
   "Síndrome de Guillain-Barré": {
   "overview": "Polirradiculoneuropatia imunomediada aguda, com variantes desmielinizantes e axonais.",
   "points": [
