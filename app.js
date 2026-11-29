@@ -6,7 +6,7 @@ const MODULES=["Ginecologia","Obstetrícia","Oftalmologia","Cardiologia","Neurol
 const safe=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const validURL=u=>{try{let a=new URL(u);return a.protocol==="https:"?a.href:"#"}catch{return"#"}};
 let questions=[],sources=[],indices=[],mod="",active=null,choice="",pdfActive=null,pdfChoice="",readerSource="official",progress={},commentActive=null,localCommentUrls={},localQuestionUrls={},commentChoice="";
-function scoreable(q){return /^[A-E]$/.test(q.gabarito||"") && (["pdf","pdf-local"].includes(q.modo_resolucao) || Boolean(q.enunciado&&Array.isArray(q.alternativas)))}
+function scoreable(q){return /^[A-E]$/.test(q.gabarito||"") && (["pdf","pdf-local","external"].includes(q.modo_resolucao) || Boolean(q.enunciado&&Array.isArray(q.alternativas)))}
 function answerMatches(q,letter){return q.gabarito===letter||(Array.isArray(q.gabaritos_aceitos)&&q.gabaritos_aceitos.includes(letter));}
 function displayAnswer(q){return Array.isArray(q.gabaritos_aceitos)&&q.gabaritos_aceitos.length>1?q.gabaritos_aceitos.join(" ou "):q.gabarito;}
 function semesterOf(q){if(q.semestre)return String(q.semestre);let m=String(q.edicao||q.caderno||"").match(/20\d{2}\.([12])/);return m?m[1]:"";}
@@ -126,7 +126,7 @@ function metrics(){
 function renderIndex(){
   const items=currentIndex(),root=$("indexed");
   root.innerHTML=items.length?items.map(q=>{
-    const p=progress[q.id]||{},hasReader=q.modo_resolucao==="pdf",commentOnly=["comentario","pdf-local"].includes(q.modo_resolucao),graded=scoreable(q),answered=Boolean(p.answer);
+    const p=progress[q.id]||{},hasReader=["pdf","external"].includes(q.modo_resolucao),commentOnly=["comentario","pdf-local"].includes(q.modo_resolucao),graded=scoreable(q),answered=Boolean(p.answer);
     const state=graded?(answered?(answerMatches(q,p.answer)?"✓ Acertou":"✕ Errou"):"Não resolvida"):commentOnly?"Gabarito comentado":q.gabarito==="PENDENTE"?"Gabarito indisponível":q.gabarito==="ANULADA"?"Anulada":"Excluída da pontuação";
     const favored='<button data-pdf-star="'+safe(q.id)+'">'+(p.starred?"★ Favorita":"☆ Favoritar")+'</button>';
     const controls=hasReader?'<button data-pdf-open="'+safe(q.id)+'">'+(graded?"Abrir e responder":"Consultar sem pontuação")+'</button> '+favored:commentOnly?'<button data-comment-open="'+safe(q.id)+'">'+(q.modo_resolucao==="pdf-local"?"Abrir e responder":"Ver gabarito e comentário")+'</button> '+favored:'<a href="'+safe(validURL(q.fonte_url))+'" target="_blank" rel="noopener noreferrer">Abrir no caderno original ↗</a>';
@@ -500,7 +500,7 @@ function openComment(id){
   if(window.NIEPAEMPdf)window.NIEPAEMPdf.restore(q.semestre).catch(()=>null);
 }
 function openPdf(id){
-  pdfActive=indices.find(q=>q.id===id&&q.modo_resolucao==="pdf");
+  pdfActive=indices.find(q=>q.id===id&&["pdf","external"].includes(q.modo_resolucao));
   if(!pdfActive)return;
   pdfChoice="";readerSource="official";
   $("quiz").classList.remove("comment-dialog");$("quiz").classList.add("pdf-dialog");
@@ -563,7 +563,17 @@ function renderStudy(q){
   (exam?'<p><a href="'+safe(exam[1])+'" target="_blank" rel="noopener noreferrer">Ver prova comentada · '+safe(exam[0])+'</a></p><p class="muted">'+(q.pagina_comentario?'Confira o comentário e use o gabarito do Atlas Med para as respostas retificadas.':'Procure a questão '+safe(q.numero)+' na fonte e compare o enunciado. A cobertura e a ordem das questões podem variar conforme o caderno.')+'</p>':'')+
   '</section>';
 }
+function drawExternalExam(){
+ const q=pdfActive,p=progress[q.id]||{},answered=Boolean(p.answer),n=q.alternativas_quantidade||4;
+ const btns=Array.from({length:n},(_,i)=>{const l="ABCDE"[i];return '<button class="choice answer-letter '+(pdfChoice===l?"chosen":"")+'" data-pdf-choice="'+l+'"><b>'+l+'</b></button>'}).join("");
+ const feedback=answered?'<div class="feedback"><b>'+(answerMatches(q,p.answer)?"✓ Acertou":"✕ Errou")+'</b><p>Gabarito: '+safe(q.gabarito)+'</p><p>'+safe(q.gabarito_status)+'</p><a href="'+safe(validURL(q.gabarito_url))+'" target="_blank" rel="noopener noreferrer">Fonte do gabarito ↗</a></div><button id="pdf-retry">Responder novamente</button>'+renderTopicReview(q)+renderQuestionNote(q):'<div class="answer-grid">'+btns+'</div><button id="pdf-submit" disabled>Corrigir resposta</button>';
+ const external=q.resolucao_comentada;
+ $("quiz-body").innerHTML='<div class="reader-layout"><div class="reader-pdf"><h3>'+safe(q.instituicao+' '+q.ano+' · questão '+q.numero)+'</h3><p>Página '+safe(q.pagina)+' do caderno. Consulte o enunciado e as alternativas originais na fonte externa antes de responder.</p><a href="'+safe(validURL(q.fonte_url))+'" target="_blank" rel="noopener noreferrer">Abrir caderno original ↗</a><p class="muted">A transcrição local desta edição ainda não está disponível.</p>'+(external?'<a href="'+safe(validURL(external[1]))+'" target="_blank" rel="noopener noreferrer">Resolução comentada externa · '+safe(external[0])+' ↗</a>':'')+'</div><div class="reader-answer"><span class="tag">'+safe(q.modulo)+'</span><h2>'+safe(q.tema)+'</h2><p class="muted">'+safe(q.caderno)+'</p>'+feedback+'</div></div>';
+}
+
 function drawPdf(){
+ if(pdfActive?.modo_resolucao==="external"){drawExternalExam();return;}
+
  const q=pdfActive,p=progress[q.id]||{},graded=scoreable(q),answered=Boolean(p.answer),n=q.alternativas_quantidade||4;
  const official=validURL(q.pdf_url || q.fonte_url),strategy=validURL(q.resolucao_pdf_url),checked=validURL(q.resolucao_verificada_url),mirror=validURL(q.pdf_espelho_url);
  const outside=q.instituicao==="NIEPAEM";
@@ -600,7 +610,7 @@ function drawPdf(){
  if(transcriptQuestion)showPdfTranscript($("quiz-body").querySelector("[data-transcript-bank]"));
 }
 function openQuiz(id){$("quiz").classList.remove("pdf-dialog");pdfActive=null;active=questions.find(q=>q.id===id);if(!active)return;choice=progress[id]?.answer||"";drawQuiz();showQuiz();}
-function drawQuiz(){let q=active,p=progress[q.id]||{},answered=Boolean(p.answer);$("quiz-body").innerHTML='<span class="tag">'+safe(q.instituicao)+' · '+safe(q.ano)+'</span><span class="tag">'+safe(q.modulo)+'</span><h2>'+safe(q.tema)+'</h2>'+(q.formato==="adaptacao_editorial"?'<p class="muted">Redação editorial da questão '+safe(q.numero)+' · '+safe(q.caderno)+'. Não é transcrição literal.</p>':'')+'<p>'+safe(q.enunciado)+'</p>'+q.alternativas.map((a,i)=>{let l="ABCDE"[i],cls=answered?(l===q.gabarito?"correct":l===p.answer?"wrong":""):choice===l?"chosen":"";return '<button class="choice '+cls+'" data-choice="'+l+'" '+(answered?"disabled":"")+'> <b>'+l+'.</b> '+safe(a)+'</button>'}).join("")+(answered?'<div class="feedback"><b>Gabarito: '+safe(q.gabarito)+'</b><p>'+safe(q.comentario||"Confira a fonte oficial.")+'</p>'+(q.formato==="adaptacao_editorial"?'<p class="muted">'+safe(q.gabarito_status)+'</p><a href="'+safe(validURL(q.gabarito_url))+'" target="_blank" rel="noopener noreferrer">Fonte do gabarito</a>':'')+'</div>'+renderTopicReview(q)+renderQuestionNote(q):"")+'<div class="quiz-actions">'+(answered?'<button id="retry">Responder novamente</button>':'<button id="submit" '+(!choice||!q.gabarito||q.gabarito==="ANULADA"?"disabled":"")+'>Confirmar resposta</button>')+(q.fonte_url?'<a href="'+safe(validURL(q.fonte_url))+'" target="_blank" rel="noopener noreferrer">Fonte original ↗</a>':"")+'</div>';}
+function drawQuiz(){let q=active,p=progress[q.id]||{},answered=Boolean(p.answer);$("quiz-body").innerHTML='<span class="tag">'+safe(q.instituicao)+' · '+safe(q.ano)+'</span><span class="tag">'+safe(q.modulo)+'</span><h2>'+safe(q.tema)+'</h2>'+(q.formato==="adaptacao_editorial"?'<p class="muted">Redação editorial da questão '+safe(q.numero)+' · '+safe(q.caderno)+'. Não é transcrição literal.</p>':'')+'<p>'+safe(q.enunciado)+'</p>'+q.alternativas.map((a,i)=>{let l="ABCDE"[i],cls=answered?(l===q.gabarito?"correct":l===p.answer?"wrong":""):choice===l?"chosen":"";return '<button class="choice '+cls+'" data-choice="'+l+'" '+(answered?"disabled":"")+'> <b>'+l+'.</b> '+safe(a)+'</button>'}).join("")+(answered?'<div class="feedback"><b>Gabarito: '+safe(q.gabarito)+'</b><p>'+safe(q.comentario||"Confira a fonte oficial.")+'</p>'+(q.formato==="adaptacao_editorial"?'<p class="muted">'+safe(q.gabarito_status)+'</p><a href="'+safe(validURL(q.gabarito_url))+'" target="_blank" rel="noopener noreferrer">Fonte do gabarito</a>':'')+'</div>'+renderTopicReview(q)+renderQuestionNote(q):"")+'<div class="quiz-actions">'+(answered?'<button id="retry">Responder novamente</button>':'<button id="submit" '+(!choice||!q.gabarito||q.gabarito==="ANULADA"?"disabled":"")+'>Confirmar resposta</button>')+(answered&&q.resolucao_externa?'<a href="'+safe(validURL(q.resolucao_externa))+'" target="_blank" rel="noopener noreferrer">Resolução comentada externa ↗</a>':"")+(q.fonte_url?'<a href="'+safe(validURL(q.fonte_url))+'" target="_blank" rel="noopener noreferrer">Fonte original ↗</a>':"")+'</div>';}
 function switchView(v){document.querySelectorAll(".view").forEach(e=>e.classList.toggle("hidden",e.id!=="view-"+v));document.querySelectorAll("[data-view]").forEach(e=>e.classList.toggle("active",e.dataset.view===v));}
 document.addEventListener("niepaem-pdf-updated",e=>{
  if(commentActive&&commentActive.semestre===e.detail.semester&&commentActive.modo_resolucao==="pdf-local")renderComment(commentActive);
@@ -677,7 +687,7 @@ function archivedResidencyQuestions(exams) {
   };
  }));
 }
-async function load(){bootFilters();if(new URLSearchParams(location.search).get("modulo")==="pendentes")mod=pendingModule;await initPersonalMode();try{let responses=await Promise.all([fetch("data/questoes.json?v=2"),fetch("data/provas.json?v=5"),fetch("data/indices.json"),fetch("data/niepaem-2026-1.json"),fetch("data/niepaem-2026-2.json"),fetch("data/unifesp-2025.json"),fetch("data/unifesp-2026.json"),fetch("data/classificacao.json?v=4"),fetch("data/usp-2023-2024.json"),fetch("data/unesp-unifesp-2023-2024.json"),fetch("data/residencia-2021-2022.json?v=3")]);if(responses.some(r=>!r.ok))throw Error("Não foi possível carregar o acervo.");let data=await Promise.all(responses.map(r=>r.json()));[questions,sources,indices]=data.slice(0,3);const archived=archivedUspQuestions(data[8],indices);indices=[...indices.filter(q=>q.instituicao!=="USP"||q.ano!==2024),...archived,...archivedResidencyQuestions([...data[9],...data[10]]),...data[3],...data[4],...data[5],...data[6]].map(q=>{
+async function load(){bootFilters();if(new URLSearchParams(location.search).get("modulo")==="pendentes")mod=pendingModule;await initPersonalMode();try{let responses=await Promise.all([fetch("data/questoes.json?v=3"),fetch("data/provas.json?v=6"),fetch("data/indices.json"),fetch("data/niepaem-2026-1.json"),fetch("data/niepaem-2026-2.json"),fetch("data/unifesp-2025.json"),fetch("data/unifesp-2026.json"),fetch("data/classificacao.json?v=4"),fetch("data/usp-2023-2024.json"),fetch("data/unesp-unifesp-2023-2024.json"),fetch("data/residencia-2021-2022.json?v=3"),fetch("data/residencia-2020-index.json?v=1")]);if(responses.some(r=>!r.ok))throw Error("Não foi possível carregar o acervo.");let data=await Promise.all(responses.map(r=>r.json()));[questions,sources,indices]=data.slice(0,3);const archived=archivedUspQuestions(data[8],indices);indices=[...indices.filter(q=>q.instituicao!=="USP"||q.ano!==2024),...archived,...archivedResidencyQuestions([...data[9],...data[10]]),...data[3],...data[4],...data[5],...data[6],...data[11]].map(q=>{
  const classification=data[7][q.id];
  if(!classification)return q;
  const [modulo,tema,pagina]=classification;
