@@ -67,8 +67,8 @@
     "id": "unifesp-2020-ad-q001",
     "instituicao": "UNIFESP",
     "ano": 2020,
-    "numero": 1,
-    "caderno": "Acesso direto · numeração MedAlvo (diferente do caderno de Dermatologia)",
+    "numero": 100,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
     "modulo": "Saúde Coletiva",
     "tema": "Estudos epidemiológicos",
     "subtema": "Prevalência e incidência",
@@ -82,18 +82,18 @@
     ],
     "gabarito": "C",
     "comentario": "O delineamento investiga a presença do desfecho na avaliação inicial. O denominador é o conjunto de pacientes com colecistite e o numerador corresponde aos que apresentam bacteremia detectada. Isso estima prevalência no grupo, não incidência, que exige identificar novos eventos em uma população sob risco durante intervalo de observação. Não se deve inverter o denominador.",
-    "fonte_url": "https://medalvo.com.br/gabarito/unifesp-2020/",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "gabarito_url": "https://medalvo.com.br/gabarito/unifesp-2020/",
     "formato": "adaptacao_editorial",
     "reproducao_autorizada": false,
     "conteudo_reproduzido": false,
-    "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
+    "gabarito_status": "Gabarito conferido pela correspondência com a questão 1 da base MedAlvo; questão 100 do caderno 762.",
     "status_classificacao": "Classificada pelo enunciado conferido",
     "resumo": "Estudos epidemiológicos",
-    "resolucao_externa": "https://medalvo.com.br/gabarito/unifesp-2020/",
+    "resolucao_externa": "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/",
     "resolucao_comentada": [
-      "MedAlvo · resolução de exemplo e plataforma",
-      "https://medalvo.com.br/gabarito/unifesp-2020/"
+      "SanarMed · prova comentada (buscar pelo enunciado)",
+      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
     ]
   }
 ]
