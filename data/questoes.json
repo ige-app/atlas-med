@@ -3,8 +3,8 @@
     "id": "usp-2020-ad-q002",
     "instituicao": "USP",
     "ano": 2020,
-    "numero": 2,
-    "caderno": "Acesso direto · numeração da fonte secundária",
+    "numero": 99,
+    "caderno": "Acesso direto · caderno de 15/11/2019 (MedAlvo nº 2)",
     "modulo": "Neonatologia",
     "tema": "Paralisia braquial obstétrica",
     "subtema": "Lesão superior do plexo braquial e reabilitação",
@@ -17,14 +17,19 @@
     ],
     "gabarito": "D",
     "comentario": "O padrão sugere lesão superior do plexo braquial (C5–C6), conhecida como paralisia de Erb. Deve-se examinar também clavícula, úmero e função distal, excluir lesões associadas e orientar mobilização suave conforme avaliação. A fisioterapia e o seguimento especializado ajudam a preservar amplitude e acompanhar recuperação. Ultrassom craniano não é exame de escolha para a lesão periférica. A conduta pode variar se houver fratura ou outra lesão concomitante.",
-    "fonte_url": "https://medalvo.com.br/gabarito/usp-sp-2020/#questao-comentada",
-    "gabarito_url": "https://medalvo.com.br/gabarito/usp-sp-2020/",
+    "fonte_url": "https://www.passeidireto.com/arquivo/116042402/usp-sp-2020-prova-de-acesso-direto-residencia-medica",
+    "gabarito_url": "https://es.passeidireto.com/arquivo/75905365/fmusp-2020-gabarito",
     "formato": "adaptacao_editorial",
     "reproducao_autorizada": false,
     "conteudo_reproduzido": false,
-    "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
+    "gabarito_status": "Cópia do gabarito da FMUSP; versão final ainda não confrontada",
     "status_classificacao": "Classificada pelo enunciado conferido",
-    "resumo": "Paralisia braquial obstétrica"
+    "resumo": "Paralisia braquial obstétrica",
+    "resolucao_comentada": [
+      "Gran Questões · prova comentada",
+      "https://questoes.grancursosonline.com.br/prova/hospital-universitario-da-usp-sp-2019-usp-residencia-medica-areas-basicas-e-acesso-direto-2"
+    ],
+    "resolucao_externa": "https://questoes.grancursosonline.com.br/prova/hospital-universitario-da-usp-sp-2019-usp-residencia-medica-areas-basicas-e-acesso-direto-2"
   },
   {
     "id": "unesp-2020-ad-q001",
@@ -51,7 +56,12 @@
     "conteudo_reproduzido": false,
     "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
     "status_classificacao": "Classificada pelo enunciado conferido",
-    "resumo": "Dengue"
+    "resumo": "Dengue",
+    "resolucao_externa": "https://medalvo.com.br/gabarito/fmb-2020/",
+    "resolucao_comentada": [
+      "MedAlvo · resolução de exemplo e plataforma",
+      "https://medalvo.com.br/gabarito/fmb-2020/"
+    ]
   },
   {
     "id": "unifesp-2020-ad-q001",
@@ -79,6 +89,11 @@
     "conteudo_reproduzido": false,
     "gabarito_status": "Fonte secundária; não confrontado com documento oficial",
     "status_classificacao": "Classificada pelo enunciado conferido",
-    "resumo": "Estudos epidemiológicos"
+    "resumo": "Estudos epidemiológicos",
+    "resolucao_externa": "https://medalvo.com.br/gabarito/unifesp-2020/",
+    "resolucao_comentada": [
+      "MedAlvo · resolução de exemplo e plataforma",
+      "https://medalvo.com.br/gabarito/unifesp-2020/"
+    ]
   }
 ]
