@@ -259,11 +259,26 @@ for(const exam of olderExams){
   if(!Number.isInteger(page)||page<1||!/^(?:[A-E]|ANULADA)$/.test(key))fail("Página ou gabarito inválido: "+id);
  }
 }
+const residency2020 = read("data/residencia-2020-index.json");
+unique(residency2020,"id","residência 2020");
+const historical2020 = [...questions.filter(q=>q.ano===2020),...residency2020];
+unique(historical2020,"id","questões de 2020");
+unique(historical2020.map(q=>({key:q.instituicao+" "+q.numero})),"key","numeração 2020");
+for(const q of residency2020){
+  validateMetadata(q,"residência 2020");
+  if(q.ano!==2020||!["USP","UNESP","UNIFESP"].includes(q.instituicao)||!Number.isInteger(q.numero)||q.numero<1||q.numero>100||!q.subtema||!q.resumo||!q.gabarito_status||q.modo_resolucao!=="external"||q.conteudo_reproduzido!==false||![4,5].includes(q.alternativas_quantidade))fail("Registro externo 2020 inválido: "+q.id);
+  if(!/^https:\/\//.test(q.fonte_url||"")||!Array.isArray(q.resolucao_comentada)||!q.resolucao_comentada[0]||!/^https:\/\//.test(q.resolucao_comentada[1]||""))fail("Fonte externa 2020 inválida: "+q.id);
+  if(q.gabarito==="PENDENTE"){if(q.instituicao!=="UNIFESP")fail("Gabarito pendente inesperado: "+q.id);}
+  else if(!/^[A-E]$/.test(q.gabarito)||!/^https:\/\//.test(q.gabarito_url||""))fail("Gabarito 2020 inválido: "+q.id);
+  if(q.pagina!==undefined&&(!Number.isInteger(q.pagina)||q.pagina<1))fail("Página 2020 inválida: "+q.id);
+}
+for(const bank of ["USP","UNESP"]){if(historical2020.filter(q=>q.instituicao===bank).length!==100)fail(bank+" 2020: cobertura incompleta");}
+
 if (errors.length) {
   console.error("Falha na validação do Atlas Med:\n" + errors.map(x => "• " + x).join("\n"));
   process.exitCode = 1;
 } else {
   const archiveCount = Object.values(archivedUsp).reduce((total, exam) => total + exam.questoes.length, 0);
   const legacyCount = indices.filter(q => q.instituicao === "USP" && q.ano === 2024).length;
-  console.log("Dados válidos:", sources.length, "fontes,", seen.size + archiveCount - legacyCount + archivedResidency.reduce((total, exam)=>total+exam.questoes.length,0) + olderExams.reduce((total, exam)=>total+exam.questoes.length,0), "questões indexadas,", questions.filter(q=>q.reproducao_autorizada===true).length, "questões com texto autorizado;", questions.filter(q=>q.formato==="adaptacao_editorial").length, "adaptações editoriais.");
+  console.log("Dados válidos:", sources.length, "fontes,", seen.size + residency2020.length + archiveCount - legacyCount + archivedResidency.reduce((total, exam)=>total+exam.questoes.length,0) + olderExams.reduce((total, exam)=>total+exam.questoes.length,0), "questões indexadas,", questions.filter(q=>q.reproducao_autorizada===true).length, "questões com texto autorizado;", questions.filter(q=>q.formato==="adaptacao_editorial").length, "adaptações editoriais.");
 }
