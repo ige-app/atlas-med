@@ -4860,18 +4860,24 @@
     "tema": "Ventilação mecânica",
     "subtema": "Pressão de suporte",
     "resumo": "Tema indexado: Ventilação mecânica. Consulte o enunciado no caderno externo.",
-    "gabarito": "PENDENTE",
-    "gabarito_status": "Numeração do caderno 762 ainda não conciliada com o gabarito externo; sem pontuação",
+    "gabarito": "E",
+    "gabarito_status": "Resposta conferida pelo enunciado e comentário público do MedPrep; não é documento oficial da banca.",
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1",
+    "comentario_resumido": "PSV é um modo espontâneo disparado pelo paciente, com pressão de suporte inspiratória. Modos controlados podem iniciar ciclos sem esforço."
   },
   {
     "id": "unifesp-2020-c762-q003",
@@ -4883,18 +4889,24 @@
     "tema": "Melanoma",
     "subtema": "Índice de Breslow",
     "resumo": "Tema indexado: Melanoma. Consulte o enunciado no caderno externo.",
-    "gabarito": "PENDENTE",
-    "gabarito_status": "Numeração do caderno 762 ainda não conciliada com o gabarito externo; sem pontuação",
+    "gabarito": "E",
+    "gabarito_status": "Resposta conferida pelo enunciado e comentário público do MedPrep; não é documento oficial da banca.",
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1",
+    "comentario_resumido": "A espessura de Breslow orienta ampliação das margens e avaliação da indicação de pesquisa de linfonodo sentinela."
   },
   {
     "id": "unifesp-2020-c762-q004",
@@ -4911,13 +4923,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q005",
@@ -4934,13 +4950,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q006",
@@ -4957,13 +4977,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q007",
@@ -4980,13 +5004,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q008",
@@ -5003,13 +5031,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q009",
@@ -5026,13 +5058,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q010",
@@ -5049,13 +5085,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q011",
@@ -5072,13 +5112,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q012",
@@ -5095,13 +5139,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q014",
@@ -5118,13 +5166,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q016",
@@ -5141,13 +5193,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q017",
@@ -5164,13 +5220,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q018",
@@ -5187,13 +5247,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q021",
@@ -5210,13 +5274,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q022",
@@ -5233,13 +5301,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q025",
@@ -5256,13 +5328,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q026",
@@ -5279,13 +5355,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q027",
@@ -5302,13 +5382,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q030",
@@ -5325,13 +5409,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q031",
@@ -5348,13 +5436,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q032",
@@ -5371,13 +5463,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q034",
@@ -5394,13 +5490,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q035",
@@ -5417,13 +5517,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q036",
@@ -5440,13 +5544,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q038",
@@ -5463,13 +5571,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q040",
@@ -5486,13 +5598,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q046",
@@ -5509,13 +5625,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q048",
@@ -5532,13 +5652,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q049",
@@ -5555,13 +5679,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q053",
@@ -5578,13 +5706,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q055",
@@ -5601,13 +5733,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q059",
@@ -5624,13 +5760,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q062",
@@ -5647,13 +5787,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q063",
@@ -5670,13 +5814,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q064",
@@ -5693,13 +5841,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q065",
@@ -5716,13 +5868,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q066",
@@ -5739,13 +5895,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q067",
@@ -5762,13 +5922,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q068",
@@ -5785,13 +5949,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q069",
@@ -5808,13 +5976,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q072",
@@ -5831,13 +6003,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q076",
@@ -5854,13 +6030,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q079",
@@ -5877,13 +6057,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q081",
@@ -5900,13 +6084,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q083",
@@ -5923,13 +6111,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q084",
@@ -5946,13 +6138,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q087",
@@ -5969,13 +6165,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q090",
@@ -5992,13 +6192,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q091",
@@ -6015,13 +6219,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q092",
@@ -6038,13 +6246,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q094",
@@ -6061,13 +6273,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q096",
@@ -6084,13 +6300,17 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
   },
   {
     "id": "unifesp-2020-c762-q099",
@@ -6107,12 +6327,1284 @@
     "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
     "fonte_formato": "HTML externo",
     "resolucao_comentada": [
-      "SanarMed · questões comentadas (buscar pelo enunciado; ordem diferente)",
-      "https://sanarmed.com/questoes-de-concursos/prova/unifesp/2020/"
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
     ],
     "modo_resolucao": "external",
     "alternativas_quantidade": 5,
     "conteudo_reproduzido": false,
-    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência"
+    "status_classificacao": "Classificada pelo caderno; gabarito pendente de correspondência",
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ]
+  },
+  {
+    "id": "unifesp-2020-c762-q002",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 2,
+    "modulo": "Anestesiologia",
+    "tema": "Anestesia peridural",
+    "subtema": "Anatomia do espaço epidural",
+    "resumo": "Tema indexado: Anestesia peridural. Consulte o enunciado no caderno externo.",
+    "gabarito": "A",
+    "gabarito_status": "Resposta conferida pelo enunciado e comentário público do MedPrep; não é documento oficial da banca.",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "O anestésico é depositado fora da dura-máter, no espaço epidural. Diferentemente da raquianestesia, não deve atingir o líquor. A descrição de espaço virtual corresponde à alternativa discutida pela fonte, embora o espaço epidural contenha gordura e plexos venosos.",
+    "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+  },
+  {
+    "id": "unifesp-2020-c762-q013",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 13,
+    "modulo": "Cirurgia Pediátrica",
+    "tema": "Atresia de esôfago",
+    "subtema": "Diagnóstico pré-natal",
+    "resumo": "Tema indexado: Atresia de esôfago. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Polidrâmnio e ausência de bolha gástrica sugerem atresia esofágica sem fístula distal, pois não há passagem adequada de líquido ao estômago.",
+    "gabarito_editorial": "A"
+  },
+  {
+    "id": "unifesp-2020-c762-q015",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 15,
+    "modulo": "Saúde Coletiva",
+    "tema": "Declaração de óbito",
+    "subtema": "Óbito por causa externa",
+    "resumo": "Tema indexado: Declaração de óbito. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Quando a morte decorre de trauma, mesmo que tardia, o encaminhamento médico-legal é indicado; o médico assistente não emite a declaração como se fosse causa natural.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q019",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 19,
+    "modulo": "Ortopedia",
+    "tema": "Fratura exposta",
+    "subtema": "Classificação de Gustilo e Anderson",
+    "resumo": "Tema indexado: Fratura exposta. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "A contaminação importante pode caracterizar lesão tipo III independentemente do tamanho da ferida. Antibiótico precoce, proteção estéril e desbridamento cirúrgico urgente são fundamentais.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q020",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 20,
+    "modulo": "Neurologia",
+    "tema": "Síndrome de Guillain-Barré",
+    "subtema": "Fraqueza ascendente e arreflexia",
+    "resumo": "Tema indexado: Síndrome de Guillain-Barré. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Déficit motor progressivo associado à arreflexia e parestesias sugere polirradiculoneuropatia aguda. Avaliar função respiratória e disautonomia.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q023",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 23,
+    "modulo": "Neurologia",
+    "tema": "Cefaleia",
+    "subtema": "Sinais de alerta e neuroimagem",
+    "resumo": "Tema indexado: Cefaleia. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Cefaleia nova e progressiva após os 50 anos, especialmente diante de suspeita de neoplasia, exige investigação estrutural mesmo com exame neurológico normal.",
+    "gabarito_editorial": "B"
+  },
+  {
+    "id": "unifesp-2020-c762-q024",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 24,
+    "modulo": "Gastroenterologia",
+    "tema": "Hepatite autoimune",
+    "subtema": "Autoanticorpos e diagnóstico",
+    "resumo": "Tema indexado: Hepatite autoimune. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "FAN e anticorpo antimúsculo liso apoiam hepatite autoimune tipo 1. IgG, exclusão de outras hepatopatias e histologia complementam a avaliação.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q028",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 28,
+    "modulo": "Endocrinologia",
+    "tema": "Hipertireoidismo",
+    "subtema": "Tempestade tireotóxica",
+    "resumo": "Tema indexado: Hipertireoidismo. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Tireotoxicose com disfunção sistêmica e alteração mental exige tratamento urgente; tionamida antes do iodeto, controle adrenérgico conforme hemodinâmica, corticoide e suporte.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q029",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 29,
+    "modulo": "Endocrinologia",
+    "tema": "Nódulo tireoidiano",
+    "subtema": "Achados ultrassonográficos",
+    "resumo": "Tema indexado: Nódulo tireoidiano. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Entre os achados listados, hipoecogenicidade é sinal de suspeição. O risco global depende do conjunto ultrassonográfico e do sistema de classificação utilizado.",
+    "gabarito_editorial": "A"
+  },
+  {
+    "id": "unifesp-2020-c762-q033",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 33,
+    "modulo": "Nefrologia",
+    "tema": "Síndrome antifosfolípide",
+    "subtema": "Nefropatia vascular",
+    "resumo": "Tema indexado: Síndrome antifosfolípide. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Hipertensão, hematúria e proteinúria podem decorrer de nefropatia antifosfolípide. Hiperplasia intimal e atrofia cortical focal são alterações crônicas.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q037",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 37,
+    "modulo": "Nefrologia",
+    "tema": "Doença renal diabética",
+    "subtema": "Bloqueio do sistema renina-angiotensina",
+    "resumo": "Tema indexado: Doença renal diabética. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Na doença renal proteinúrica com hipertensão, IECA ou BRA reduzem albuminúria e protegem o rim; monitorar creatinina e potássio.",
+    "gabarito_editorial": "C"
+  },
+  {
+    "id": "unifesp-2020-c762-q039",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 39,
+    "modulo": "Pneumologia",
+    "tema": "Pneumonia",
+    "subtema": "CURB-65 e tratamento ambulatorial",
+    "resumo": "Tema indexado: Pneumonia. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "O escore estima gravidade da pneumonia comunitária; baixo risco e estabilidade favorecem manejo ambulatorial, com seleção antimicrobiana conforme comorbidades e contexto.",
+    "gabarito_editorial": "B"
+  },
+  {
+    "id": "unifesp-2020-c762-q041",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 41,
+    "modulo": "Infectologia",
+    "tema": "Herpes genital",
+    "subtema": "Vesículas recorrentes",
+    "resumo": "Tema indexado: Herpes genital. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Vesículas agrupadas dolorosas sobre base eritematosa, seguidas de ulceração e recidivas, sugerem HSV. Antivirais diminuem duração e sintomas, mas não erradicam latência."
+  },
+  {
+    "id": "unifesp-2020-c762-q042",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 42,
+    "modulo": "Geriatria",
+    "tema": "Delirium",
+    "subtema": "Confusão aguda e flutuante",
+    "resumo": "Tema indexado: Delirium. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "A alteração aguda e flutuante da atenção em idoso sugere delirium. Investigar causas infecciosas, metabólicas e medicamentosas. Sedação só quando necessária para segurança, com cautela.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q043",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 43,
+    "modulo": "Ortopedia",
+    "tema": "Espondilodiscite",
+    "subtema": "Lombalgia com sinais de alarme",
+    "resumo": "Tema indexado: Espondilodiscite. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Febre, dor vertebral intensa e cirurgia recente levantam suspeita de infecção; RM é o exame mais sensível, enquanto radiografia pode ser normal inicialmente.",
+    "gabarito_editorial": "B"
+  },
+  {
+    "id": "unifesp-2020-c762-q044",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 44,
+    "modulo": "Mastologia",
+    "tema": "Hiperplasia ductal atípica",
+    "subtema": "Conduta após biópsia",
+    "resumo": "Tema indexado: Hiperplasia ductal atípica. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Hiperplasia ductal atípica em biópsia de lesão suspeita pode subestimar carcinoma; exérese diagnóstica é habitualmente indicada, conforme concordância radiopatológica.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q045",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 45,
+    "modulo": "Ginecologia",
+    "tema": "Reserva ovariana",
+    "subtema": "Hormônio antimülleriano",
+    "resumo": "Tema indexado: Reserva ovariana. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "O AMH se relaciona à população de folículos pequenos e costuma variar menos ao longo do ciclo do que outros marcadores. Interpretar idade, método laboratorial e uso hormonal.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q047",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 47,
+    "modulo": "Ginecologia",
+    "tema": "Mioma uterino",
+    "subtema": "Desejo reprodutivo e adenomiose",
+    "resumo": "Tema indexado: Mioma uterino. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Mioma intramural pequeno sem distorção cavitária não implica automaticamente cirurgia. Individualizar pela localização, sintomas e avaliação da fertilidade; evitar embolização como primeira opção para quem deseja gestar."
+  },
+  {
+    "id": "unifesp-2020-c762-q050",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 50,
+    "modulo": "Ginecologia",
+    "tema": "Endometriose",
+    "subtema": "Transformação maligna do endometrioma",
+    "resumo": "Tema indexado: Endometriose. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Carcinoma ovariano de células claras e endometrioide são histologias associadas à endometriose.",
+    "gabarito_editorial": "C"
+  },
+  {
+    "id": "unifesp-2020-c762-q051",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 51,
+    "modulo": "Obstetrícia",
+    "tema": "Trabalho de parto prematuro",
+    "subtema": "Tocólise",
+    "resumo": "Tema indexado: Trabalho de parto prematuro. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Nifedipina e atosibana são opções tocolíticas; seu objetivo é ganhar tempo para medidas como corticoterapia antenatal, quando indicadas.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q052",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 52,
+    "modulo": "Obstetrícia",
+    "tema": "Parto operatório vaginal",
+    "subtema": "Bradicardia fetal no expulsivo",
+    "resumo": "Tema indexado: Parto operatório vaginal. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Bradicardia persistente demanda avaliação e eventual abreviação do parto. Escolha do instrumento depende da posição fetal, estação, experiência e pré-requisitos de segurança."
+  },
+  {
+    "id": "unifesp-2020-c762-q054",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 54,
+    "modulo": "Obstetrícia",
+    "tema": "HIV na gestação",
+    "subtema": "Via de parto e amamentação",
+    "resumo": "Tema indexado: HIV na gestação. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Com carga viral adequadamente suprimida, parto vaginal pode ser possível. No protocolo brasileiro, amamentação é contraindicada para mulheres vivendo com HIV. Há alternativas com formulações equivalentes no caderno; verificar gabarito."
+  },
+  {
+    "id": "unifesp-2020-c762-q056",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 56,
+    "modulo": "Obstetrícia",
+    "tema": "Gestação gemelar",
+    "subtema": "Momento do parto por corionicidade",
+    "resumo": "Tema indexado: Gestação gemelar. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "O momento do parto depende de corionicidade, amnionicidade e complicações. Gêmeos monoamnióticos exigem nascimento mais precoce; consultar a diretriz vigente na época da prova."
+  },
+  {
+    "id": "unifesp-2020-c762-q057",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 57,
+    "modulo": "Obstetrícia",
+    "tema": "Sangramento na primeira metade da gestação",
+    "subtema": "Ameaça de abortamento",
+    "resumo": "Tema indexado: Sangramento na primeira metade da gestação. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Colo fechado com sangramento inicial pode sugerir ameaça de abortamento, mas é preciso excluir ectópica e confirmar viabilidade por ultrassom; não indicar esvaziamento sem diagnóstico."
+  },
+  {
+    "id": "unifesp-2020-c762-q058",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 58,
+    "modulo": "Obstetrícia",
+    "tema": "Distocia no trabalho de parto",
+    "subtema": "Período expulsivo prolongado",
+    "resumo": "Tema indexado: Distocia no trabalho de parto. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Avaliar progressão, posição e vitalidade fetal, condições maternas e possibilidade de parto instrumental. A duração isolada não define toda a conduta."
+  },
+  {
+    "id": "unifesp-2020-c762-q060",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 60,
+    "modulo": "Ginecologia",
+    "tema": "Câncer do colo uterino",
+    "subtema": "Estadiamento FIGO",
+    "resumo": "Tema indexado: Câncer do colo uterino. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Pelo FIGO 2018, tumor restrito ao colo com 3,5 cm corresponde a IB2. Cirurgia radical ou tratamento definitivo dependem da avaliação oncológica; a questão usa o estadiamento histórico.",
+    "gabarito_editorial": "C"
+  },
+  {
+    "id": "unifesp-2020-c762-q061",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 61,
+    "modulo": "Ginecologia",
+    "tema": "Hiperplasia endometrial",
+    "subtema": "Atipia e preservação da fertilidade",
+    "resumo": "Tema indexado: Hiperplasia endometrial. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Progestagênio contínuo pode ser opção conservadora em paciente selecionada com desejo reprodutivo, após excluir carcinoma coexistente e com vigilância histológica.",
+    "gabarito_editorial": "B"
+  },
+  {
+    "id": "unifesp-2020-c762-q070",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 70,
+    "modulo": "Infectologia",
+    "tema": "Meningococcemia",
+    "subtema": "Sepse com púrpura",
+    "resumo": "Tema indexado: Meningococcemia. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Febre, instabilidade hemodinâmica e lesões petequiais/equimóticas rapidamente progressivas sugerem meningococcemia mesmo sem meningismo; é emergência.",
+    "gabarito_editorial": "A"
+  },
+  {
+    "id": "unifesp-2020-c762-q071",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 71,
+    "modulo": "Otorrinolaringologia",
+    "tema": "Mastoidite",
+    "subtema": "Complicação de otite média",
+    "resumo": "Tema indexado: Mastoidite. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Inflamação retroauricular e deslocamento do pavilhão após otite sugerem mastoidite aguda, com necessidade de avaliação hospitalar e antibiótico parenteral.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q073",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 73,
+    "modulo": "Infectologia",
+    "tema": "Dengue",
+    "subtema": "Sinais de alarme e hidratação",
+    "resumo": "Tema indexado: Dengue. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Dor abdominal intensa é sinal de alarme; perfusão alterada exige avaliação urgente e hidratação intravenosa conforme classificação de gravidade.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q074",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 74,
+    "modulo": "Nefrologia",
+    "tema": "Glomerulonefrite pós-estreptocócica",
+    "subtema": "Síndrome nefrítica e complemento",
+    "resumo": "Tema indexado: Glomerulonefrite pós-estreptocócica. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Após infecção estreptocócica, hematúria glomerular, edema e hipertensão são típicos. C3 geralmente retorna ao normal em seis a oito semanas.",
+    "gabarito_editorial": "C"
+  },
+  {
+    "id": "unifesp-2020-c762-q075",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 75,
+    "modulo": "Obstetrícia",
+    "tema": "Aleitamento materno",
+    "subtema": "Ingurgitamento mamário",
+    "resumo": "Tema indexado: Aleitamento materno. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Ordenha suave para facilitar pega, mamadas frequentes e compressas frias para alívio ajudam no ingurgitamento. Evitar massagem agressiva.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q077",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 77,
+    "modulo": "Pediatria",
+    "tema": "Celulite pré-septal",
+    "subtema": "Infecção palpebral",
+    "resumo": "Tema indexado: Celulite pré-septal. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Movimentos oculares normais e ausência de sinais orbitários favorecem celulite pré-septal; casos leves selecionados podem receber antibiótico oral, com seguimento próximo.",
+    "gabarito_editorial": "D"
+  },
+  {
+    "id": "unifesp-2020-c762-q078",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 78,
+    "modulo": "Pediatria",
+    "tema": "Alimentação complementar",
+    "subtema": "Consumo de suco de frutas",
+    "resumo": "Tema indexado: Alimentação complementar. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Prefira fruta inteira; consumo excessivo de sucos pode contribuir para excesso calórico e obesidade. Antes dos seis meses, recomenda-se aleitamento exclusivo quando possível.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q080",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 80,
+    "modulo": "Obstetrícia",
+    "tema": "Placenta prévia",
+    "subtema": "Hemorragia e instabilidade",
+    "resumo": "Tema indexado: Placenta prévia. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Sangramento recorrente e indolor com tônus uterino normal sugere placenta prévia. Instabilidade e hemorragia intensa exigem ressuscitação e resolução obstétrica urgente.",
+    "gabarito_editorial": "B"
+  },
+  {
+    "id": "unifesp-2020-c762-q082",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 82,
+    "modulo": "Neonatologia",
+    "tema": "Triagem neonatal",
+    "subtema": "Teste do pezinho e prevenção de sequelas",
+    "resumo": "Tema indexado: Triagem neonatal. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Triagem identifica risco antes dos sintomas e requer confirmação diagnóstica e tratamento precoce; obter e revisar resultados oportunamente.",
+    "gabarito_editorial": "A"
+  },
+  {
+    "id": "unifesp-2020-c762-q085",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 85,
+    "modulo": "Saúde Coletiva",
+    "tema": "Farmacovigilância",
+    "subtema": "Reação adversa a medicamentos",
+    "resumo": "Tema indexado: Farmacovigilância. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "A definição clássica envolve resposta nociva e não intencional a doses habituais usadas para prevenção, diagnóstico ou tratamento.",
+    "gabarito_editorial": "A"
+  },
+  {
+    "id": "unifesp-2020-c762-q086",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 86,
+    "modulo": "Saúde Coletiva",
+    "tema": "Vigilância epidemiológica",
+    "subtema": "Cadeia de transmissão",
+    "resumo": "Tema indexado: Vigilância epidemiológica. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Tratamento da fonte na tuberculose, controle vetorial na dengue e vacinação do hospedeiro contra tétano exemplificam intervenções em pontos diferentes da cadeia.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q088",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 88,
+    "modulo": "Saúde Coletiva",
+    "tema": "Estudos epidemiológicos",
+    "subtema": "Coorte prospectiva",
+    "resumo": "Tema indexado: Estudos epidemiológicos. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Seguimento de indivíduos para avaliar prognóstico segundo características basais configura estudo observacional prospectivo e analítico.",
+    "gabarito_editorial": "A"
+  },
+  {
+    "id": "unifesp-2020-c762-q089",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 89,
+    "modulo": "Saúde Coletiva",
+    "tema": "SUS",
+    "subtema": "Universalidade e direito à saúde",
+    "resumo": "Tema indexado: SUS. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "O direito à saúde não depende de vínculo previdenciário; estrangeiros e imigrantes também têm acesso às ações do SUS.",
+    "gabarito_editorial": "C"
+  },
+  {
+    "id": "unifesp-2020-c762-q093",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 93,
+    "modulo": "Psiquiatria",
+    "tema": "Esquizofrenia",
+    "subtema": "Sintomas psicóticos e duração",
+    "resumo": "Tema indexado: Esquizofrenia. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Sintomas psicóticos, desorganização e retraimento com prejuízo funcional prolongado sugerem esquizofrenia após exclusão de causas orgânicas, afetivas e substâncias.",
+    "gabarito_editorial": "E"
+  },
+  {
+    "id": "unifesp-2020-c762-q095",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 95,
+    "modulo": "Saúde Coletiva",
+    "tema": "Estudos epidemiológicos",
+    "subtema": "Viés de seleção em caso-controle",
+    "resumo": "Tema indexado: Estudos epidemiológicos. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Controles hospitalares podem ter distribuição de exposição diferente da população de origem. Isso pode distorcer a OR; o sentido depende da seleção e da exposição."
+  },
+  {
+    "id": "unifesp-2020-c762-q097",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 97,
+    "modulo": "Saúde Coletiva",
+    "tema": "SUS",
+    "subtema": "Regionalização das redes de atenção",
+    "resumo": "Tema indexado: SUS. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "A organização regional articula municípios e níveis de complexidade para garantir integralidade e acesso.",
+    "gabarito_editorial": "C"
+  },
+  {
+    "id": "unifesp-2020-c762-q098",
+    "instituicao": "UNIFESP",
+    "ano": 2020,
+    "caderno": "Acesso direto · Dermatologia, cód. 762",
+    "numero": 98,
+    "modulo": "Saúde Coletiva",
+    "tema": "Saúde do trabalhador",
+    "subtema": "Sofrimento psíquico na profissão médica",
+    "resumo": "Tema indexado: Saúde do trabalhador. Consulte o enunciado no caderno externo.",
+    "gabarito": "PENDENTE",
+    "gabarito_status": "Gabarito oficial ainda não conciliado; sem pontuação",
+    "fonte_url": "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020",
+    "fonte_formato": "HTML externo",
+    "resolucao_comentada": [
+      "MedPrep · prova comentada (cadastro pode ser exigido)",
+      "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    ],
+    "resolucao_alternativa": [
+      "Estratégia MED · compilação comentada",
+      "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
+    ],
+    "modo_resolucao": "external",
+    "alternativas_quantidade": 5,
+    "conteudo_reproduzido": false,
+    "status_classificacao": "Classificada pelo caderno",
+    "comentario_resumido": "Idealização, sobrecarga e frustrações profissionais podem afetar saúde mental; prevenção inclui condições de trabalho e apoio institucional.",
+    "gabarito_editorial": "A"
   }
 ]
