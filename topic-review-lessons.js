@@ -1,6 +1,333 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Indicadores de saúde": {
+   "overview": "Indicadores traduzem eventos de saúde em medidas comparáveis, úteis para diagnosticar necessidades, monitorar desigualdades e avaliar políticas. Sempre identifique numerador, denominador, população, período e fator de multiplicação.",
+   "points": [
+     [
+       "Mortalidade geral e específica",
+       "Óbitos de residentes durante o período / população residente estimada, geralmente × 1.000 para mortalidade geral ou × 100.000 para causas específicas. Mortalidade proporcional usa todos os óbitos como denominador; não representa risco populacional."
+     ],
+     [
+       "Mortalidade infantil",
+       "Óbitos de menores de um ano / nascidos vivos × 1.000. Neonatal precoce: 0–6 dias; tardia: 7–27 dias; pós-neonatal: 28–364 dias. A componente neonatal é muito influenciada pela assistência gestacional, ao parto e neonatal."
+     ],
+     [
+       "Mortalidade materna",
+       "Óbitos maternos relacionados à gestação ou agravados por ela, durante a gravidez ou até 42 dias após seu término, excluídas causas acidentais/incidentes / nascidos vivos × 100.000. Não confundir com mortalidade de todas as mulheres em idade fértil."
+     ],
+     [
+       "Incidência, prevalência e letalidade",
+       "Incidência acumulada: novos casos / população inicialmente sob risco; prevalência: casos existentes / população avaliada; letalidade: óbitos pela doença / casos da doença × 100. Padronize por idade quando comparar populações de estruturas etárias diferentes."
+     ],
+     [
+       "Sistemas de informação",
+       "SIM: mortalidade; SINASC: nascidos vivos; SINAN: agravos de notificação; SIH/SUS: internações financiadas pelo SUS. Sub-registro, mudanças na definição de caso e qualidade dos denominadores podem distorcer comparações."
+     ]
+   ],
+   "sources": [
+     [
+       "RIPSA · Fichas de qualificação de indicadores de mortalidade",
+       "https://www.ripsa.org.br/fichasidb/c-mortalidade"
+     ],
+     [
+       "Ministério da Saúde · Dados abertos, mortalidade infantil",
+       "https://dadosabertos.saude.gov.br/dataset/ripsa-mortalidade-dimensao-1-mortalidade-infantil-e-na-infancia"
+     ]
+   ]
+ },
+ "SUS": {
+   "overview": "O SUS é um sistema público universal, organizado em rede regionalizada e hierarquizada. A Constituição de 1988 estabelece a saúde como direito de todos e dever do Estado. As Leis 8.080 e 8.142 de 1990 são centrais para questões de residência.",
+   "points": [
+     [
+       "Princípios",
+       "Universalidade: acesso a todos; integralidade: articulação da promoção, prevenção, tratamento e reabilitação; equidade: adequação das ações às necessidades e redução das desigualdades. A Lei 8.080 também prevê igualdade de assistência sem preconceitos ou privilégios."
+     ],
+     [
+       "Organização",
+       "Descentralização político-administrativa com direção única em cada esfera; regionalização e hierarquização da rede; APS como coordenadora do cuidado, com acesso a outros níveis conforme necessidade. A União, estados e municípios compartilham responsabilidades."
+     ],
+     [
+       "Controle social",
+       "Conferência de Saúde ocorre ordinariamente a cada quatro anos e propõe diretrizes. Conselho de Saúde é permanente e deliberativo, atua na formulação de estratégias e controle da execução, inclusive econômico-financeira. A representação dos usuários é paritária em relação ao conjunto dos demais segmentos."
+     ],
+     [
+       "Financiamento e setor privado",
+       "O financiamento é compartilhado pelas três esferas. Serviços privados podem participar complementarmente, mediante contrato ou convênio, com preferência para entidades filantrópicas e sem fins lucrativos; não substituem a responsabilidade estatal."
+     ],
+     [
+       "Pegadinhas",
+       "Equidade não significa ofertar o mesmo a todos. Descentralização não é ausência de coordenação interfederativa. Controle social não se confunde com vigilância sanitária. Saúde suplementar não é sinônimo de participação complementar no SUS."
+     ]
+   ],
+   "sources": [
+     [
+       "Brasil · Lei 8.080/1990",
+       "https://planalto.gov.br/ccivil_03/leis/l8080.htm"
+     ],
+     [
+       "Brasil · Lei 8.142/1990",
+       "https://www.planalto.gov.br/ccivil_03/leis/l8142.htm"
+     ]
+   ]
+ },
+ "Refluxo gastroesofágico": {
+   "overview": "A DRGE ocorre quando o refluxo do conteúdo gástrico provoca sintomas incômodos ou complicações. Relaxamentos transitórios do esfíncter esofágico inferior, hérnia hiatal, obesidade e depuração esofágica prejudicada contribuem para o refluxo.",
+   "points": [
+     [
+       "Clínica",
+       "Pirose e regurgitação são manifestações típicas. Dor torácica exige avaliação de etiologia cardíaca quando pertinente. Disfagia, sangramento, anemia e perda ponderal justificam investigação precoce por endoscopia."
+     ],
+     [
+       "Diagnóstico",
+       "Sem sinais de alarme, sintomas típicos permitem teste terapêutico com IBP por oito semanas. Endoscopia avalia esofagite, estenose e Barrett, mas resultado normal não exclui DRGE. Monitorização do refluxo é útil em casos incertos; manometria avalia motilidade e auxilia no planejamento cirúrgico."
+     ],
+     [
+       "Tratamento",
+       "IBP usualmente 30–60 minutos antes da refeição; reavaliar indicação, adesão e dose mínima eficaz. Redução de peso quando indicada, evitar refeições próximas ao sono e elevar cabeceira se sintomas noturnos. Individualizar alimentos desencadeantes."
+     ],
+     [
+       "Refratariedade e complicações",
+       "Confirmar uso correto do IBP e diagnóstico antes de escalar tratamento. Barrett exige avaliação própria. Cirurgia antirrefluxo é opção selecionada para refluxo objetivamente documentado, sobretudo quando há sintomas persistentes ou hérnia hiatal relevante."
+     ]
+   ],
+   "sources": [
+     [
+       "ACG · Diretriz de DRGE, 2022",
+       "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+     ]
+   ]
+ },
+ "Sarampo": {
+   "overview": "Infecção viral aguda de elevada transmissibilidade por via respiratória. A combinação de febre, tosse, coriza, conjuntivite e exantema maculopapular deve levantar suspeita, especialmente se houver exposição ou vacinação incompleta.",
+   "points": [
+     [
+       "Quadro clínico",
+       "Pródromo febril respiratório, manchas de Koplik na mucosa oral e exantema que tipicamente começa na face e progride em direção caudal. Complicações incluem otite, pneumonia, diarreia e encefalite."
+     ],
+     [
+       "Diagnóstico e vigilância",
+       "Notificar imediatamente a suspeita (até 24 horas), sem aguardar confirmação. Coletar amostras para sorologia e biologia molecular conforme o protocolo de vigilância, além de investigar contatos e deslocamentos."
+     ],
+     [
+       "Precauções e manejo",
+       "Adotar precauções para aerossóis e evitar exposição de suscetíveis. Tratamento principalmente de suporte; vitamina A é indicada em crianças conforme orientação ministerial e avaliação profissional. Antibióticos apenas para complicação bacteriana indicada."
+     ],
+     [
+       "Prevenção",
+       "Vacinação tríplice viral conforme calendário vigente e situação epidemiológica. Bloqueio seletivo idealmente dentro de 72 horas após identificação/notificação do caso, conforme vigilância local. Avaliar imunoglobulina para contatos elegíveis de alto risco; vacina viva é contraindicada em gestantes e imunossupressão grave."
+     ],
+     [
+       "Provas antigas",
+       "Calendários e orientações de bloqueio mudam; diferenciar recomendação vigente da época da prova."
+     ]
+   ],
+   "sources": [
+     [
+       "Ministério da Saúde · Sarampo",
+       "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sarampo"
+     ],
+     [
+       "Ministério da Saúde · Nota técnica 345/2025",
+       "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2025/nota-tecnica-conjunta-no-345-2025-cgvdi-dpni-svsa-ms.pdf/view"
+     ]
+   ]
+ },
+ "Hanseníase": {
+   "overview": "Infecção crônica por Mycobacterium leprae que compromete principalmente pele e nervos periféricos. O diagnóstico e o tratamento precoces reduzem transmissão e incapacidade. A resposta imune do hospedeiro determina grande parte das manifestações.",
+   "points": [
+     [
+       "Diagnóstico",
+       "Sinais cardinais: lesão cutânea com alteração de sensibilidade; comprometimento de nervo periférico com alteração sensitiva, motora ou autonômica; ou identificação do bacilo em exame apropriado. Baciloscopia negativa não exclui a forma paucibacilar."
+     ],
+     [
+       "Formas clínicas",
+       "Tuberculoide: poucas lesões bem delimitadas, perda sensitiva e resposta celular intensa. Virchowiana: infiltração difusa, numerosas lesões e maior carga bacilar; dimorfa: características intermediárias e instabilidade imunológica. Classificação operacional PB/MB orienta duração do tratamento."
+     ],
+     [
+       "Tratamento no SUS",
+       "Poliquimioterapia unificada com rifampicina, dapsona e clofazimina; em geral seis doses mensais para PB e doze para MB, com esquema ajustado à idade/peso. Provas antigas podem cobrar a antiga PQT-PB sem clofazimina; consultar PCDT da época."
+     ],
+     [
+       "Reações hansênicas",
+       "Tipo 1 (reversa): inflamação de lesões e neurite, frequentemente tratada com corticoide conforme gravidade. Tipo 2 (eritema nodoso hansênico): nódulos dolorosos e manifestações sistêmicas; talidomida em situações elegíveis, com restrições rigorosas pela teratogenicidade. Neurite requer avaliação urgente."
+     ],
+     [
+       "Prevenção de incapacidades",
+       "Examinar contatos, orientar sinais e sintomas e avaliar vacinação BCG conforme protocolo; acompanhar sensibilidade, força, olhos, mãos e pés. Reação não significa automaticamente falha terapêutica."
+     ]
+   ],
+   "sources": [
+     [
+       "Ministério da Saúde · PCDT de Hanseníase, 2022",
+       "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hanseniase/publicacoes/protocolo-clinico-e-diretrizes-terapeuticas-da-hanseniase-2022/view"
+     ]
+   ]
+ },
+ "Hemorragia digestiva": {
+   "overview": "Sangramento do trato gastrointestinal pode apresentar hematêmese, melena ou hematoquezia. A prioridade inicial é reconhecer instabilidade hemodinâmica e estabilizar o paciente, antes de buscar a etiologia definitiva.",
+   "points": [
+     [
+       "Localização",
+       "Hemorragia alta: origem proximal ao ligamento de Treitz; úlcera péptica e varizes são causas importantes. Melena sugere origem alta, mas não é exclusiva. Hematoquezia com choque pode representar hemorragia alta volumosa; causas baixas incluem divertículos e angiodisplasia."
+     ],
+     [
+       "Abordagem inicial",
+       "Avaliar ABC, sinais de choque, acessos venosos, hemograma, coagulação, função renal e tipagem. Hemoglobina inicial pode subestimar perda aguda. Em pacientes estáveis com HDA, estratégia transfusional restritiva com limiar em torno de 7 g/dL; individualizar em hemorragia maciça, choque ou doença cardiovascular."
+     ],
+     [
+       "HDA não varicosa",
+       "Glasgow-Blatchford auxilia estratificação. Endoscopia geralmente em até 24 horas após estabilização. Úlcera com sangramento ativo ou vaso visível requer hemostasia endoscópica e IBP em alta dose após tratamento; adrenalina isolada não é terapia definitiva."
+     ],
+     [
+       "Suspeita varicosa",
+       "Em paciente com cirrose, iniciar precocemente droga vasoativa e antibioticoprofilaxia conforme protocolo, além de endoscopia após ressuscitação; ligadura elástica para varizes esofágicas. Avaliar TIPS em casos selecionados."
+     ],
+     [
+       "Hemorragia baixa",
+       "Em sangramento persistente hemodinamicamente significativo, angiotomografia pode localizar o foco; colonoscopia após preparo e estabilização conforme cenário."
+     ]
+   ],
+   "sources": [
+     [
+       "ACG · Upper gastrointestinal and ulcer bleeding, 2021",
+       "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+     ],
+     [
+       "Baveno VII · Consenso de hipertensão portal",
+       "https://doi.org/10.1016/j.jhep.2021.12.022"
+     ]
+   ]
+ },
+ "Derrame pleural": {
+   "overview": "Acúmulo anormal de líquido no espaço pleural. Transudatos decorrem principalmente de alteração de pressões hidrostática/oncótica; exsudatos de inflamação, lesão pleural ou redução de drenagem linfática.",
+   "points": [
+     [
+       "Clínica e imagem",
+       "Dispneia, dor pleurítica, macicez à percussão, murmúrio vesicular e frêmito reduzidos. Radiografia sugere derrame; ultrassonografia identifica líquido, septações e guia a punção."
+     ],
+     [
+       "Critérios de Light",
+       "Exsudato se pelo menos um: proteína pleural/sérica >0,5; LDH pleural/sérica >0,6; LDH pleural >2/3 do limite superior normal de LDH sérica. Diuréticos podem transformar um transudato cardíaco em aparente exsudato; interpretar contexto e gradiente de albumina."
+     ],
+     [
+       "Toracocentese",
+       "Indicada em derrame novo inexplicado ou atípico, conforme avaliação. Insuficiência cardíaca típica com derrame bilateral e resposta adequada ao tratamento pode dispensar punção inicial. Analisar células, proteínas, LDH, pH, glicose, cultura e citologia conforme hipótese."
+     ],
+     [
+       "Parapneumônico",
+       "Pus caracteriza empiema e indica drenagem. Na suspeita de infecção pleural, pH ≤7,2 indica alto risco e favorece drenagem quando segura; cultura positiva, loculações e outros achados também orientam. Antibiótico e controle do foco."
+     ],
+     [
+       "Tuberculose e neoplasia",
+       "Exsudato linfocítico pode ocorrer em ambos. ADA auxilia investigação de TB em contexto adequado; citologia pode detectar malignidade, e resultado negativo não a exclui. Considerar biópsia pleural quando indicado."
+     ]
+   ],
+   "sources": [
+     [
+       "British Thoracic Society · Pleural disease guideline, 2023",
+       "https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304"
+     ]
+   ]
+ },
+ "Síndrome coronariana aguda": {
+   "overview": "Isquemia miocárdica aguda, geralmente por ruptura ou erosão de placa aterosclerótica com trombose. Inclui IAM com supra de ST, IAM sem supra e angina instável. Diagnóstico e reperfusão oportunos reduzem perda miocárdica.",
+   "points": [
+     [
+       "Reconhecimento",
+       "Dor ou pressão torácica, irradiação, dispneia, sudorese e náuseas. ECG de 12 derivações idealmente em até 10 minutos; repetir se inicial não diagnóstico. Troponina de alta sensibilidade seriada auxilia diagnóstico; não aguardar troponina diante de quadro com indicação inequívoca de reperfusão."
+     ],
+     [
+       "IAM com supra",
+       "Preferir angioplastia primária quando disponível em tempo adequado. Se atraso previsto para ICP exceder 120 minutos desde o primeiro contato médico, sintomas geralmente até 12 horas e ausência de contraindicações, considerar fibrinólise e transferência para estratégia farmacoinvasiva."
+     ],
+     [
+       "IAM sem supra e angina instável",
+       "Não usar fibrinolítico. Estratificar risco e definir estratégia invasiva pela instabilidade, sintomas recorrentes, alterações eletrocardiográficas e risco isquêmico. Elevação/queda de troponina com evidência de isquemia diferencia IAM de angina instável."
+     ],
+     [
+       "Tratamento inicial",
+       "AAS se não contraindicado, segundo antiagregante e anticoagulação conforme estratégia e risco hemorrágico, estatina de alta intensidade. Oxigênio não é rotina em normoxemia. Nitrato exige cautela em hipotensão, infarto de VD e uso recente de inibidores de PDE5."
+     ],
+     [
+       "Complicações e prevenção",
+       "Reconhecer arritmias, choque e complicações mecânicas (ruptura de septo, músculo papilar e parede livre). Após fase aguda, reabilitação, controle de fatores de risco e terapia antitrombótica individualizada."
+     ]
+   ],
+   "sources": [
+     [
+       "ACC/AHA · Diretriz de síndromes coronarianas agudas, 2025",
+       "https://pubmed.ncbi.nlm.nih.gov/40014670/"
+     ]
+   ]
+ },
+ "Parada cardiorrespiratória": {
+   "overview": "Na PCR adulta, reconhecer inconsciência, ausência de respiração normal (gasping não conta) e ausência de pulso definido em até dez segundos para profissional treinado. Acionar ajuda e iniciar RCP imediatamente.",
+   "points": [
+     [
+       "RCP de qualidade",
+       "Compressões 100–120/min, profundidade de cerca de 5 cm evitando ultrapassar 6 cm, retorno completo do tórax e interrupções mínimas. Sem via aérea avançada, 30:2; com via aérea avançada, compressões contínuas e uma ventilação a cada seis segundos. Alternar compressor aproximadamente a cada dois minutos."
+     ],
+     [
+       "Ritmos chocáveis",
+       "FV e TV sem pulso: desfibrilar prontamente e retomar RCP por dois minutos. Energia bifásica conforme fabricante; se desconhecida, usar máxima disponível recomendada pelo equipamento. Adrenalina 1 mg IV/IO a cada 3–5 minutos após tentativas iniciais de desfibrilação; amiodarona ou lidocaína em FV/TV refratária conforme algoritmo."
+     ],
+     [
+       "Ritmos não chocáveis",
+       "Assistolia e atividade elétrica sem pulso: não desfibrilar; adrenalina 1 mg IV/IO assim que possível e repetir a cada 3–5 minutos, RCP contínua e investigação de causas reversíveis."
+     ],
+     [
+       "Hs e Ts",
+       "Hipovolemia, hipóxia, acidose, hipo/hipercalemia, hipotermia; pneumotórax hipertensivo, tamponamento, toxinas, trombose pulmonar e coronariana. Capnografia auxilia confirmação de tubo, monitoramento da RCP e identificação de retorno da circulação."
+     ],
+     [
+       "Após retorno da circulação",
+       "Otimizar oxigenação, ventilação e perfusão, buscar etiologia e avaliar reperfusão coronariana quando indicada. Prevenir febre e realizar cuidados neurológicos conforme protocolo. Não aplicar automaticamente doses e algoritmos adultos a crianças ou recém-nascidos."
+     ]
+   ],
+   "sources": [
+     [
+       "AHA · Adult Advanced Life Support, 2025",
+       "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support/"
+     ]
+   ]
+ },
+ "Doença inflamatória pélvica": {
+   "overview": "Infecção ascendente do trato genital superior, frequentemente polimicrobiana e associada a Chlamydia trachomatis e Neisseria gonorrhoeae. Pode causar endometrite, salpingite, abscesso tubo-ovariano e sequelas reprodutivas.",
+   "points": [
+     [
+       "Suspeita clínica",
+       "Dor pélvica ou abdominal baixa, dispareunia, corrimento, sangramento anormal e dor à mobilização cervical, uterina ou anexial. Febre pode estar ausente. Baixo limiar para tratamento empírico quando a suspeita é suficiente e não há causa alternativa mais provável."
+     ],
+     [
+       "Investigação",
+       "Teste de gravidez para excluir ectópica, testes para gonococo/clamídia e outras IST conforme protocolo, exame ginecológico e ultrassom se suspeita de abscesso ou diagnóstico diferencial. Teste cervical negativo não exclui infecção superior."
+     ],
+     [
+       "Tratamento ambulatorial",
+       "Exemplo de esquema para DIP leve/moderada: ceftriaxona 500 mg IM dose única + doxiciclina 100 mg VO a cada 12 horas por 14 dias + metronidazol 500 mg VO a cada 12 horas por 14 dias. Adequar ao protocolo local, peso, gestação e alergias."
+     ],
+     [
+       "Internação",
+       "Considerar quando não se pode excluir emergência cirúrgica, há gravidez, abscesso tubo-ovariano, quadro grave, intolerância ao tratamento oral ou ausência de melhora em até 72 horas. Usar esquema parenteral conforme avaliação."
+     ],
+     [
+       "Seguimento e sequelas",
+       "Reavaliar em 48–72 horas; avaliar e tratar parceiros conforme diretrizes de IST, orientar abstinência até tratamento concluído e resolução clínica. Sequelas incluem infertilidade tubária, ectópica e dor pélvica crônica. DIU não precisa ser removido de rotina imediatamente; avaliar evolução."
+     ]
+   ],
+   "sources": [
+     [
+       "Ministério da Saúde · PCDT IST, atualizado em 2024",
+       "https://www.gov.br/saude/pt-br/assuntos/pcdt/a/atencao-integral-as-pessoas-com-infeccoes-sexualmente-transmissiveis/view"
+     ],
+     [
+       "CDC · Pelvic inflammatory disease",
+       "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+     ]
+   ]
+ },
+
  "Estudos epidemiológicos": {"overview":"A prevalência expressa a proporção com um desfecho existente em um recorte; incidência quantifica novos eventos em população sob risco ao longo do tempo.","points":[["Transversal","Mede o estado de exposição e desfecho no momento da avaliação; pode estimar prevalência."],["Coorte","Acompanha uma população para detectar eventos novos e pode comparar riscos ou taxas."],["Caso-controle","Seleciona por desfecho e compara exposição prévia; a medida de associação usual é a odds ratio."],["Denominador","Identifique quem entrou no estudo antes de escolher a medida. Resultados de amostra clínica não representam automaticamente a população geral."]],"sources":[["CDC · Principles of Epidemiology","https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/index.html"]]},
  "Paralisia braquial obstétrica": {"overview":"Lesão do plexo braquial associada ao nascimento, com fraqueza de distribuição variável. O acometimento superior clássico de C5–C6 compromete abdução e rotação externa do ombro e flexão do cotovelo.","points":[["Exame","Compare Moro, movimentos espontâneos, preensão, sensibilidade e integridade osteoarticular. Pesquise sinais de lesões mais extensas e lesão frênica."],["Conduta","Acompanhe recuperação e encaminhe precocemente à equipe especializada quando houver déficit persistente. Oriente exercícios suaves e reabilitação conforme avaliação, considerando lesões associadas."],["Diferenciais","Fratura de clavícula ou úmero, pseudoparalisia dolorosa e alterações neurológicas centrais podem produzir assimetria motora."]],"sources":[["Canadian Paediatric Society · Neonatal brachial plexus palsy","https://cps.ca/en/documents/position/neonatal-brachial-plexus-palsy"]]},
  "Anemia megaloblástica": {
