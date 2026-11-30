@@ -4877,7 +4877,16 @@
       "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
     ],
     "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1",
-    "comentario_resumido": "PSV é um modo espontâneo disparado pelo paciente, com pressão de suporte inspiratória. Modos controlados podem iniciar ciclos sem esforço."
+    "comentario_resumido": "PSV é um modo espontâneo disparado pelo paciente, com pressão de suporte inspiratória. Modos controlados podem iniciar ciclos sem esforço.",
+    "enunciado_parafraseado": "Qual modalidade de ventilação mecânica convencional requer que o paciente inicie a inspiração para receber assistência de pressão?",
+    "alternativas_parafraseadas": [
+      "Ventilação controlada por pressão",
+      "Ventilação controlada por volume",
+      "Ventilação a jato de alta frequência",
+      "Ventilação oscilatória de alta frequência",
+      "Ventilação com pressão de suporte"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q003",
@@ -4906,7 +4915,16 @@
       "https://med.estrategia.com/cadernos-e-simulados/cadernos/3abf1683-4f9b-433c-8984-62592b3d4085"
     ],
     "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1",
-    "comentario_resumido": "A espessura de Breslow orienta ampliação das margens e avaliação da indicação de pesquisa de linfonodo sentinela."
+    "comentario_resumido": "A espessura de Breslow orienta ampliação das margens e avaliação da indicação de pesquisa de linfonodo sentinela.",
+    "enunciado_parafraseado": "Uma biópsia excisional confirma melanoma cutâneo. Entre os parâmetros histopatológicos abaixo, qual orienta mais diretamente a definição das margens cirúrgicas?",
+    "alternativas_parafraseadas": [
+      "Ulceração do tumor",
+      "Quantidade de mitoses",
+      "Nível anatômico de Clark",
+      "Padrão de crescimento vertical",
+      "Espessura tumoral de Breslow"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q004",
@@ -6366,7 +6384,16 @@
     "conteudo_reproduzido": false,
     "status_classificacao": "Classificada pelo caderno",
     "comentario_resumido": "O anestésico é depositado fora da dura-máter, no espaço epidural. Diferentemente da raquianestesia, não deve atingir o líquor. A descrição de espaço virtual corresponde à alternativa discutida pela fonte, embora o espaço epidural contenha gordura e plexos venosos.",
-    "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1"
+    "gabarito_url": "https://medprep.education/residencia-medica/unifesp/2020-acesso-direto-1",
+    "enunciado_parafraseado": "Na técnica peridural, qual descrição corresponde ao compartimento em que se deposita o anestésico?",
+    "alternativas_parafraseadas": [
+      "Espaço potencial externo à dura-máter",
+      "Compartimento ocupado por líquido cefalorraquidiano",
+      "Região entre dura-máter e aracnoide",
+      "Compartimento restrito à coluna lombar",
+      "Local de contato direto com tecido medular"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q013",
@@ -6395,7 +6422,16 @@
     "conteudo_reproduzido": false,
     "status_classificacao": "Classificada pelo caderno",
     "comentario_resumido": "Polidrâmnio e ausência de bolha gástrica sugerem atresia esofágica sem fístula distal, pois não há passagem adequada de líquido ao estômago.",
-    "gabarito_editorial": "A"
+    "gabarito_editorial": "A",
+    "enunciado_parafraseado": "Em avaliação fetal do segundo trimestre, há excesso de líquido amniótico e o estômago não é identificado à ultrassonografia. Qual alteração do tubo digestivo melhor explica esses achados?",
+    "alternativas_parafraseadas": [
+      "Interrupção esofágica sem comunicação traqueal",
+      "Obstrução duodenal proximal",
+      "Tecido ectópico do tipo coristoma",
+      "Comunicação traqueoesofágica isolada em H",
+      "Atresia esofágica com comunicação distal"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q015",
@@ -6511,7 +6547,16 @@
     "conteudo_reproduzido": false,
     "status_classificacao": "Classificada pelo caderno",
     "comentario_resumido": "Cefaleia nova e progressiva após os 50 anos, especialmente diante de suspeita de neoplasia, exige investigação estrutural mesmo com exame neurológico normal.",
-    "gabarito_editorial": "B"
+    "gabarito_editorial": "B",
+    "enunciado_parafraseado": "Uma idosa passa a ter cefaleia progressiva há semanas, diferente do padrão anterior, e está em investigação por lesão pulmonar. O exame neurológico é normal. Qual deve ser a prioridade?",
+    "alternativas_parafraseadas": [
+      "Pesquisar presbiopia como causa principal",
+      "Investigar causas secundárias por imagem encefálica",
+      "Iniciar profilaxia de cefaleia tensional sem investigação",
+      "Investigar exclusivamente as artérias cervicais por Doppler",
+      "Investigar síndrome do desfiladeiro torácico"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q024",
@@ -6656,7 +6701,16 @@
     "conteudo_reproduzido": false,
     "status_classificacao": "Classificada pelo caderno",
     "comentario_resumido": "Na doença renal proteinúrica com hipertensão, IECA ou BRA reduzem albuminúria e protegem o rim; monitorar creatinina e potássio.",
-    "gabarito_editorial": "C"
+    "gabarito_editorial": "C",
+    "enunciado_parafraseado": "Paciente com diabetes tipo 2, hipertensão, TFG estimada de 38 mL/min/1,73 m² e proteinúria próxima de 2 g/dia. Qual estratégia farmacológica é especialmente apropriada?",
+    "alternativas_parafraseadas": [
+      "Manter a pressão sem intervenção",
+      "Usar diurético exclusivamente para preservar filtração",
+      "Iniciar bloqueio do sistema renina-angiotensina com IECA ou BRA",
+      "Escolher bloqueador de canais de cálcio exclusivamente para reduzir proteinúria",
+      "Evitar IECA por causa da função renal reduzida"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q039",
@@ -7200,7 +7254,16 @@
     "conteudo_reproduzido": false,
     "status_classificacao": "Classificada pelo caderno",
     "comentario_resumido": "Dor abdominal intensa é sinal de alarme; perfusão alterada exige avaliação urgente e hidratação intravenosa conforme classificação de gravidade.",
-    "gabarito_editorial": "D"
+    "gabarito_editorial": "D",
+    "enunciado_parafraseado": "Adolescente com febre, artralgia e exantema apresenta dor abdominal intensa e perfusão periférica lentificada, após familiar com quadro semelhante. Qual hipótese e conduta melhor se ajustam ao caso?",
+    "alternativas_parafraseadas": [
+      "Sarampo e manejo sintomático oral",
+      "Sarampo e observação hospitalar",
+      "Dengue sem alarme e hidratação oral",
+      "Dengue com sinais de alarme e hidratação intravenosa em ambiente assistencial",
+      "Chikungunya e internação apenas para investigação"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q074",
@@ -7576,7 +7639,16 @@
     "conteudo_reproduzido": false,
     "status_classificacao": "Classificada pelo caderno",
     "comentario_resumido": "A organização regional articula municípios e níveis de complexidade para garantir integralidade e acesso.",
-    "gabarito_editorial": "C"
+    "gabarito_editorial": "C",
+    "enunciado_parafraseado": "Na organização das redes assistenciais do SUS, qual arranjo favorece acesso integral e uso eficiente dos serviços?",
+    "alternativas_parafraseadas": [
+      "Organização isolada em cada município",
+      "Redes independentes em cada esfera federativa",
+      "Articulação regional entre serviços e entes federativos",
+      "Responsabilidade exclusiva da União",
+      "Responsabilidade exclusiva do estado"
+    ],
+    "formato_texto": "Adaptação editorial; conferir caderno original"
   },
   {
     "id": "unifesp-2020-c762-q098",
