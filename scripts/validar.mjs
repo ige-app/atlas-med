@@ -271,8 +271,10 @@ for(const q of residency2020){
   if(q.gabarito==="PENDENTE"){if(q.instituicao!=="UNIFESP")fail("Gabarito pendente inesperado: "+q.id);}
   else if(!/^[A-E]$/.test(q.gabarito)||!/^https:\/\//.test(q.gabarito_url||""))fail("Gabarito 2020 inválido: "+q.id);
   if(q.pagina!==undefined&&(!Number.isInteger(q.pagina)||q.pagina<1))fail("Página 2020 inválida: "+q.id);
+  if(q.gabarito_editorial && (!/^[A-E]$/.test(q.gabarito_editorial)||q.gabarito!=="PENDENTE"||!q.comentario_resumido))fail("Resposta editorial misturada ao gabarito: "+q.id);
+  if(q.enunciado_parafraseado && (q.alternativas_parafraseadas?.length!==q.alternativas_quantidade||!q.formato_texto))fail("Adaptação editorial externa incompleta: "+q.id);
 }
-for(const bank of ["USP","UNESP"]){if(historical2020.filter(q=>q.instituicao===bank).length!==100)fail(bank+" 2020: cobertura incompleta");}
+for(const bank of ["USP","UNESP","UNIFESP"]){if(historical2020.filter(q=>q.instituicao===bank).length!==100)fail(bank+" 2020: cobertura incompleta");}
 
 if (errors.length) {
   console.error("Falha na validação do Atlas Med:\n" + errors.map(x => "• " + x).join("\n"));
