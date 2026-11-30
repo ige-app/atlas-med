@@ -1,6 +1,41 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Náuseas e vômitos pós-operatórios": {
+  "overview": "NVPO é complicação multifatorial da anestesia e cirurgia. Avalie risco antes do procedimento e planeje prevenção e resgate individualizados.",
+  "points": [
+    [
+      "Fisiologia",
+      "Área postrema, núcleo do trato solitário, aferências vagais gastrointestinais e sistema vestibular integram estímulos eméticos; receptores D2, 5-HT3, NK1, H1 e muscarínicos participam."
+    ],
+    [
+      "Risco",
+      "Apfel: sexo feminino, não tabagismo, história de NVPO/cinetose e opioides pós-operatórios. Risco aproximado de 10, 20, 40, 60 e 80% com zero a quatro fatores."
+    ],
+    [
+      "Clínica e diferenciais",
+      "Náusea, ânsia e vômito após cirurgia. Investigar hipotensão, hipóxia, dor, opioides, íleo ou obstrução conforme sinais clínicos. Exames não são rotineiros; eletrólitos e investigação dirigida em casos persistentes ou graves."
+    ],
+    [
+      "Prevenção e conduta",
+      "Planejar técnica anestésica, hidratação e analgesia poupadora de opioides; considerar profilaxia multimodal com classes distintas, como antagonista 5-HT3 e dexametasona. Individualizar conforme contraindicações, QT e glicemia."
+    ],
+    [
+      "Resgate e pontos de prova",
+      "Se profilaxia falhar, preferir classe farmacológica diferente; corrigir causas reversíveis e monitorar risco de aspiração. Diferenciar redução de risco basal de tratamento de sintomas instalados. Comparação específica das técnicas da questão reservada para a correção."
+    ]
+  ],
+  "sources": [
+    [
+      "Gan et al. Fifth Consensus Guidelines, publicação antecipada 2025, edição 2026",
+      "https://doi.org/10.1213/ANE.0000000000007816"
+    ],
+    [
+      "Clinical practice guidelines, edição 2025",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13001765/"
+    ]
+  ]
+},
  "Indicadores de saúde": {
    "overview": "Indicadores traduzem eventos de saúde em medidas comparáveis, úteis para diagnosticar necessidades, monitorar desigualdades e avaliar políticas. Sempre identifique numerador, denominador, população, período e fator de multiplicação.",
    "points": [
