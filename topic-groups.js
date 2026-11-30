@@ -88,6 +88,17 @@ function normalizeTopic(text){
 }
 
 const relatedTopicGroups=[
+ ["Indicadores de saúde", /indicadores? de saude|mortalidade (?:infantil|materna|neonatal|proporcional|geral|perinatal)|coeficiente de mortalidade|razao de mortalidade/],
+ ["SUS", /\bsus\b|sistema unico de saude|lei (?:n[.º°o]*\s*)?8[.]?(?:080|142)\b|regionalizacao (?:da saude|do sistema)|conferencia (?:nacional |municipal |estadual )?de saude/],
+ ["Sarampo", /\bsarampo\b/],
+ ["Parada cardiorrespiratória", /parada cardiorrespiratoria|parada cardiaca|ressuscitacao cardiopulmonar|reanimacao cardiopulmonar|(?:^|\s)pcr(?:\s|$).*?(?:ritmo|adrenalina|compress|desfibril)/],
+ ["Doença inflamatória pélvica", /doenca inflamatoria pelvica|\bsalpingite\b|abscesso tubo[- ]ovariano/],
+ ["Refluxo gastroesofágico", /refluxo gastroesofagico|\bdrge\b/],
+ ["Hemorragia digestiva", /hemorragia digestiva|sangramento (?:gastrointestinal|digestivo)|hematemese|hematoquezia|\bmelena\b/],
+ ["Derrame pleural", /derrame pleural|empiema pleural/],
+ ["Síndrome coronariana aguda", /sindrome coronariana|infarto agudo do miocardio|\biam(?:csst|ssst)?\b|angina instavel/],
+ ["Hanseníase", /\bhanseniase\b|reacao hansenica/],
+
  ["Abdome agudo", /abdome agudo|apendicite|obstrucao intestinal|suboclusao intestinal|diverticulite aguda|colecistite aguda|pancreatite (?:aguda|biliar)|isquemia mesenterica|peritonite|ulcera perfurada|invaginacao intestinal|gravidez ectopica rota|torsao (?:ovariana|anexial)/],
  ["Artrites", /artrit[ei]s?|osteoartrose|\bartrose\b|anti-ccp|\bgota\b|pseudogota|condrocalcinose|espondiloartrite/],
  ["Antibioticoterapia", /antibi[o]?tic|antimicrobian|antibioprofilax|\b(?:amoxicilina|azitromicina|ceftriaxona|penicilina|vancomicina|meropenem)\b/],
