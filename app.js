@@ -556,7 +556,7 @@ function renderStudy(q){
  const reference=validURL(note.estudo_referencia_url);
  if(!note.comentario_resumido&&!exam)return "";
  return '<section class="feedback"><h3>Resolução e revisão</h3>'+
-  (note.comentario_resumido?'<p>'+safe(note.comentario_resumido)+'</p>':'')+
+  (note.comentario_resumido?'<p class="muted">'+safe(note.comentario_tipo||(q.ano===2020&&q.instituicao==="UNIFESP"?"Comentário editorial de estudo":""))+'</p><p>'+safe(note.comentario_resumido)+'</p>':'')+
   (note.estudo_alternativas?'<h4>Por que as outras alternativas estão incorretas</h4><ul>'+note.estudo_alternativas.map(text=>'<li>'+safe(text)+'</li>').join("")+'</ul>':'')+
   (note.estudo_revisar?'<h4>O que revisar</h4><p>'+safe(note.estudo_revisar)+'</p>':'')+
   (reference!=="#" ? '<p><a href="'+safe(reference)+'" target="_blank" rel="noopener noreferrer">'+safe(note.estudo_referencia_nome)+'</a></p>':'')+
@@ -689,7 +689,7 @@ function archivedResidencyQuestions(exams) {
   };
  }));
 }
-async function load(){bootFilters();if(new URLSearchParams(location.search).get("modulo")==="pendentes")mod=pendingModule;await initPersonalMode();try{let responses=await Promise.all([fetch("data/questoes.json?v=3"),fetch("data/provas.json?v=7"),fetch("data/indices.json"),fetch("data/niepaem-2026-1.json"),fetch("data/niepaem-2026-2.json"),fetch("data/unifesp-2025.json"),fetch("data/unifesp-2026.json"),fetch("data/classificacao.json?v=4"),fetch("data/usp-2023-2024.json"),fetch("data/unesp-unifesp-2023-2024.json"),fetch("data/residencia-2021-2022.json?v=3"),fetch("data/residencia-2020-index.json?v=3")]);if(responses.some(r=>!r.ok))throw Error("Não foi possível carregar o acervo.");let data=await Promise.all(responses.map(r=>r.json()));[questions,sources,indices]=data.slice(0,3);const archived=archivedUspQuestions(data[8],indices);indices=[...indices.filter(q=>q.instituicao!=="USP"||q.ano!==2024),...archived,...archivedResidencyQuestions([...data[9],...data[10]]),...data[3],...data[4],...data[5],...data[6],...data[11]].map(q=>{
+async function load(){bootFilters();if(new URLSearchParams(location.search).get("modulo")==="pendentes")mod=pendingModule;await initPersonalMode();try{let responses=await Promise.all([fetch("data/questoes.json?v=3"),fetch("data/provas.json?v=8"),fetch("data/indices.json"),fetch("data/niepaem-2026-1.json"),fetch("data/niepaem-2026-2.json"),fetch("data/unifesp-2025.json"),fetch("data/unifesp-2026.json"),fetch("data/classificacao.json?v=4"),fetch("data/usp-2023-2024.json"),fetch("data/unesp-unifesp-2023-2024.json"),fetch("data/residencia-2021-2022.json?v=3"),fetch("data/residencia-2020-index.json?v=4")]);if(responses.some(r=>!r.ok))throw Error("Não foi possível carregar o acervo.");let data=await Promise.all(responses.map(r=>r.json()));[questions,sources,indices]=data.slice(0,3);const archived=archivedUspQuestions(data[8],indices);indices=[...indices.filter(q=>q.instituicao!=="USP"||q.ano!==2024),...archived,...archivedResidencyQuestions([...data[9],...data[10]]),...data[3],...data[4],...data[5],...data[6],...data[11]].map(q=>{
  const classification=data[7][q.id];
  if(!classification)return q;
  const [modulo,tema,pagina]=classification;
