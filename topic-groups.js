@@ -2,6 +2,7 @@
 
 // Match clinical concepts on the existing subject labels, keeping the original labels as subtopics.
 const groupedTopics = [
+ ["Náuseas e vômitos pós-operatórios", /(?:nauseas?|vomitos?).{0,35}pos[- ]operatori|\b(?:nvpo|ponv)\b/],
  ["Síndrome de Guillain-Barré", /guillain[\s-]*barre|polirradiculoneuropatia inflamatoria aguda|polirradiculoneurite desmielinizante aguda/],
  ["Ceratite", /\b(?:ceratites?|queratites?)\b/],
  ["Glaucoma", /\bglaucomas?\b/],
