@@ -1,6 +1,37 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Retinopatia diabética": {
+  "overview": "Complicação microvascular do diabetes que pode ser assintomática mesmo com lesões retinianas. A avaliação distingue retinopatia não proliferativa, proliferativa e edema macular.",
+  "points": [
+    [
+      "Anatomia e fisiopatologia",
+      "Retina neurossensorial, mácula e fóvea; hiperglicemia crônica lesa endotélio e pericitos, compromete a barreira hematorretiniana e causa extravasamento e isquemia. Hipóxia estimula VEGF."
+    ],
+    [
+      "Lesões e classificação",
+      "Microaneurismas, hemorragias intrarretinianas, exsudatos duros, manchas algodonosas, alterações venosas e IRMA são achados possíveis na forma não proliferativa. Neovascularização caracteriza a proliferativa. A ordem temporal específica fica reservada para a correção da questão."
+    ],
+    [
+      "Clínica e exames",
+      "Pode ser assintomática; edema macular causa visão central borrada; hemorragia vítrea pode causar moscas volantes e perda súbita. Fundoscopia dilatada ou retinografia para rastreio; OCT para edema macular; angiografia fluoresceínica em casos selecionados."
+    ],
+    [
+      "Rastreamento",
+      "DM2 ao diagnóstico; DM1 em geral até cinco anos após início, considerando idade/puberdade. Seguimento conforme gravidade, geralmente anual se sem lesões. Diabetes preexistente na gravidez exige avaliação precoce."
+    ],
+    [
+      "Diferenciais e conduta",
+      "Retinopatia hipertensiva, oclusões venosas e degeneração macular. Controle glicêmico, pressórico e lipídico; anti-VEGF intravítreo para edema macular central com comprometimento visual conforme critérios; fotocoagulação panretiniana para doença proliferativa, anti-VEGF em casos selecionados; vitrectomia para complicações específicas. Perda visual súbita exige avaliação urgente."
+    ]
+  ],
+  "sources": [
+    [
+      "Ministério da Saúde — PCDT Retinopatia Diabética, portaria 2021, página atualizada 21/01/2025",
+      "https://www.gov.br/saude/pt-br/assuntos/pcdt/r/retinopatia-diabetica/view"
+    ]
+  ]
+},
  "Náuseas e vômitos pós-operatórios": {
   "overview": "NVPO é complicação multifatorial da anestesia e cirurgia. Avalie risco antes do procedimento e planeje prevenção e resgate individualizados.",
   "points": [
