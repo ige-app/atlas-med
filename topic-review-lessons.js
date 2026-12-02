@@ -1,6 +1,45 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Anestesia peridural": {
+  "overview": "Bloqueios do neuroeixo interrompem a condução nervosa por anestésicos locais. Diferencie anatomia meníngea, bloqueios simpático, sensitivo e motor e técnicas de dose única ou cateter.",
+  "points": [
+    [
+      "Anatomia",
+      "Dura, aracnoide e pia são as meninges. Cone medular geralmente L1–L2 no adulto; saco dural até S2. A localização exata do depósito peridural será discutida após a tentativa da questão UNIFESP 2020 Q02."
+    ],
+    [
+      "Farmacologia",
+      "Anestésicos locais bloqueiam canais de sódio voltagem-dependentes. Lidocaína tem duração intermediária; bupivacaína e ropivacaína têm ação prolongada. Opioides podem atuar como adjuvantes."
+    ],
+    [
+      "Técnicas",
+      "Raquianestesia costuma ter início rápido e menor dose; peridural permite titulação por cateter e analgesia prolongada. Avaliar nível sensitivo e motor."
+    ],
+    [
+      "Clínica e diferenciais",
+      "Hipotensão por bloqueio simpático; bloqueio alto pode comprometer ventilação. Diferenciar cefaleia pós-punção dural, hematoma, abscesso e toxicidade sistêmica."
+    ],
+    [
+      "Avaliação e conduta",
+      "Avaliar consentimento, infecção, volemia, coagulação e antitrombóticos. Monitorar sinais vitais; tratar hipotensão com medidas individualizadas, fluidos e vasopressores. Déficit neurológico novo ou progressivo exige avaliação urgente e geralmente RM."
+    ],
+    [
+      "Pontos de prova",
+      "Cateter permite titulação; dermátomos T4 mamilo, T10 umbigo. Não confundir efeito simpático, motor e sensitivo. Intervalos de antitrombóticos dependem do fármaco, dose, função renal e manipulação do cateter."
+    ]
+  ],
+  "sources": [
+    [
+      "SBA 2020 — anestesia regional em uso de anticoagulantes",
+      "https://doi.org/10.1016/j.bjane.2020.04.018"
+    ],
+    [
+      "UNIFESP 2020 — reprodução do caderno, questão 02",
+      "https://www.passeidireto.com/arquivo/81780160/prova-unifesp-2020"
+    ]
+  ]
+},
  "Retinopatia diabética": {
   "overview": "Complicação microvascular do diabetes que pode ser assintomática mesmo com lesões retinianas. A avaliação distingue retinopatia não proliferativa, proliferativa e edema macular.",
   "points": [
