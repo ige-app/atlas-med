@@ -1,6 +1,41 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Fraturas da órbita": {
+  "overview": "Trauma orbitário exige avaliação da integridade do globo, visão e motilidade antes de decidir reparo ósseo. A relação entre paredes orbitárias, seios paranasais e músculos explica os sintomas.",
+  "points": [
+    [
+      "Anatomia",
+      "Assoalho formado principalmente pela maxila; parede medial inclui lâmina papirácea do etmoide. Nervo infraorbitário (V2) percorre o assoalho. Músculos extraoculares e gordura ocupam a órbita."
+    ],
+    [
+      "Fisiopatologia e clínica",
+      "Trauma contuso pode transmitir pressão às paredes orbitárias. Edema, alteração da posição do globo, diplopia e hipoestesia facial orientam avaliação. Correlação específica dos achados da questão reservada para a correção."
+    ],
+    [
+      "Diagnóstico",
+      "Acuidade visual, pupilas, motilidade e inspeção do globo; TC de órbitas sem contraste com cortes finos e reconstruções multiplanares. Evitar pressão sobre globo com suspeita de ruptura."
+    ],
+    [
+      "Diferenciais e urgências",
+      "Contusão muscular, lesão de nervos oculomotores, ruptura do globo e síndrome compartimental orbitária. Perda visual, defeito pupilar aferente, proptose tensa ou reflexo oculocardíaco exigem avaliação emergencial."
+    ],
+    [
+      "Conduta",
+      "Avaliação oftalmológica e maxilofacial; evitar assoar nariz, analgesia e observação em casos selecionados. Encarceramento importante, especialmente pediátrico, requer avaliação cirúrgica urgente; diplopia persistente e alteração significativa da posição do globo podem justificar reparo. Antibiótico profilático não é universal."
+    ]
+  ],
+  "sources": [
+    [
+      "American Academy of Ophthalmology — Orbital Floor Fractures",
+      "https://www.aao.org/eyenet/article/orbital-floor-fractures"
+    ],
+    [
+      "CMAJ — Orbital floor fracture, 2021",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8034345/"
+    ]
+  ]
+},
  "Anestesia peridural": {
   "overview": "Bloqueios do neuroeixo interrompem a condução nervosa por anestésicos locais. Diferencie anatomia meníngea, bloqueios simpático, sensitivo e motor e técnicas de dose única ou cateter.",
   "points": [
