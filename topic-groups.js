@@ -2,6 +2,7 @@
 
 // Match clinical concepts on the existing subject labels, keeping the original labels as subtopics.
 const groupedTopics = [
+ ["Fraturas da órbita", /fraturas?.{0,35}(?:orbita|orbitari)|blow[- ]?out|fratura.{0,25}assoalho orbitario/],
  ["Anestesia peridural", /(?:anestesia|analgesia|bloqueio|espaco|cateter)\s+(?:peridural|epidural)|\b(?:peridural|epidural)\b/],
  ["Retinopatia diabética", /retinopatia diabetica|edema macular diabetico/],
  ["Náuseas e vômitos pós-operatórios", /(?:nauseas?|vomitos?).{0,35}pos[- ]operatori|\b(?:nvpo|ponv)\b/],
