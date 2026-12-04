@@ -1,6 +1,45 @@
 "use strict";
 
 const topicReviewLessons = {
+ "DPOC": {
+  "overview": "DPOC: obstrução persistente do fluxo expiratório por doença de pequenas vias aéreas e/ou enfisema. A avaliação perioperatória distingue doença estável de descompensação e considera risco do procedimento.",
+  "points": [
+    [
+      "Fisiopatologia",
+      "Inflamação, muco e remodelamento bronquiolar, perda de retração elástica e aprisionamento aéreo; hiperinsuflação dinâmica quando o tempo expiratório é insuficiente."
+    ],
+    [
+      "Diagnóstico e classificação",
+      "Espirometria pós-broncodilatador VEF1/CVF inferior a 0,70 no contexto clínico; GOLD 1 a 4 conforme VEF1 percentual previsto; sintomas e exacerbações avaliados separadamente."
+    ],
+    [
+      "Clínica e diferenciais",
+      "Dispneia, tosse e expectoração; piora aguda exige considerar exacerbação, pneumonia, insuficiência cardíaca, embolia pulmonar e pneumotórax."
+    ],
+    [
+      "Avaliação pré-operatória",
+      "Investigar capacidade funcional, saturação basal, exacerbações, infecção, medicações e risco cirúrgico. ARISCAT pode auxiliar. Exames dirigidos à dúvida clínica; ressecção pulmonar exige avaliação funcional própria."
+    ],
+    [
+      "Conduta",
+      "Otimizar tratamento inalatório conforme sintomas e exacerbações, cessação do tabagismo, mobilização e fisioterapia quando indicada. Exacerbação requer tratamento e reavaliação de cirurgia eletiva. Individualizar técnica anestésica e ventilação; evitar hiperinsuflação dinâmica e monitorar recuperação. Comparação específica das alternativas reservada para correção."
+    ],
+    [
+      "Pontos de prova",
+      "Distinguir corticoide inalatório de sistêmico; não confundir gravidade espirométrica com risco global. Complicações incluem atelectasia, pneumonia, broncoespasmo e insuficiência respiratória."
+    ]
+  ],
+  "sources": [
+    [
+      "GOLD 2027, novembro de 2026",
+      "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_WMV.pdf"
+    ],
+    [
+      "Sociedade Brasileira de Anestesiologia, consenso de ventilação perioperatória, 2026",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13573195/"
+    ]
+  ]
+},
  "Fraturas da órbita": {
   "overview": "Trauma orbitário exige avaliação da integridade do globo, visão e motilidade antes de decidir reparo ósseo. A relação entre paredes orbitárias, seios paranasais e músculos explica os sintomas.",
   "points": [
