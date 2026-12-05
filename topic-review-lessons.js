@@ -1,6 +1,41 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Ametropias": {
+  "overview": "Erros refrativos decorrem de incompatibilidade entre potência óptica e comprimento axial ou diferenças de potência entre meridianos. Na infância, reconhecer alterações precocemente previne prejuízo do desenvolvimento visual.",
+  "points": [
+    [
+      "Fundamentos",
+      "Córnea fornece a maior parte da potência refrativa; cristalino ajusta foco pela acomodação. Emétrope focaliza raios paralelos na retina com acomodação relaxada."
+    ],
+    [
+      "Fisiopatologia",
+      "Miopia e hipermetropia envolvem posição do foco em relação à retina; astigmatismo envolve potências diferentes entre meridianos. Presbiopia decorre da perda de acomodação com a idade."
+    ],
+    [
+      "Clínica e diferenciais",
+      "Visão borrada, esforço visual e cefaleia podem acompanhar ametropias. Diferenciar doença de superfície ocular, inflamação, estrabismo e ambliopia; fotofobia intensa, dor ou perda visual aguda exigem avaliação dirigida."
+    ],
+    [
+      "Diagnóstico",
+      "Acuidade monocular, exame ocular, alinhamento, retinoscopia e refração sob cicloplegia quando indicada na infância. Ceratometria ou topografia se suspeita de irregularidade corneana."
+    ],
+    [
+      "Conduta e prova",
+      "Correção óptica individualizada, acompanhamento do desenvolvimento visual e tratamento de ambliopia quando presente. Distinguir anisometropia (diferença refrativa entre olhos) de anisocoria (diferença pupilar). Sinais dos graus e associação específica da questão serão aprofundados após a tentativa."
+    ]
+  ],
+  "sources": [
+    [
+      "Ministério da Saúde — Diretrizes de atenção à saúde ocular na infância (2013)",
+      "https://bvsms.saude.gov.br/bvs/publicacoes/diretrizes_atencao_saude_ocular_infancia.pdf"
+    ],
+    [
+      "AAO Pediatric Eye Evaluations PPP (2022, corrigido em 2026)",
+      "https://www.aao.org/education/preferred-practice-pattern/pediatric-eye-evaluations-ppp-2022"
+    ]
+  ]
+},
  "DPOC": {
   "overview": "DPOC: obstrução persistente do fluxo expiratório por doença de pequenas vias aéreas e/ou enfisema. A avaliação perioperatória distingue doença estável de descompensação e considera risco do procedimento.",
   "points": [
