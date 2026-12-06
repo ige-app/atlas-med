@@ -1,6 +1,45 @@
 "use strict";
 
 const topicReviewLessons = {
+ "Analgesia": {
+  "overview": "Analgesia perioperatória deve ser individualizada pela intensidade da dor, idade, função renal e risco respiratório; combinar mecanismos quando possível.",
+  "points": [
+    [
+      "Fundamentos",
+      "Nociceptores A-delta e C conduzem estímulos ao corno dorsal e vias ascendentes. Opioides modulam a transmissão por receptores acoplados a Gi/o, reduzindo liberação de neurotransmissores."
+    ],
+    [
+      "Farmacocinética renal",
+      "Metabolização hepática não garante segurança renal: metabólitos podem depender da excreção urinária. Avaliar atividade dos metabólitos, meia-vida, interações e função renal; a comparação nominal dos opioides fica para a correção."
+    ],
+    [
+      "Avaliação e diferenciais",
+      "Quantificar dor, avaliar ferida, perfusão, edema, déficit neurológico e sinais vitais; excluir hematoma, isquemia e síndrome compartimental quando a dor é desproporcional. Conferir creatinina, tendência da função renal, eletrólitos e medicamentos."
+    ],
+    [
+      "Conduta",
+      "Analgesia multimodal com medidas não farmacológicas, paracetamol quando adequado e técnicas regionais selecionadas. Individualizar anti-inflamatórios pelo risco renal, hemorrágico e cardiovascular. Dor intensa pode exigir analgesia titulada sob monitorização."
+    ],
+    [
+      "Segurança e prova",
+      "Monitorar consciência, frequência respiratória e oxigenação; em depressão respiratória por opioide, suporte ventilatório e naloxona conforme protocolo. Idosos requerem titulação cautelosa. Não confundir formulações de ação prolongada com resgate agudo."
+    ]
+  ],
+  "sources": [
+    [
+      "SBA — Orientação para boa prática clínica para opioides (2016)",
+      "https://www.sbahq.org/wp-content/uploads/2024/03/1-s2.0-S0034709416000350-main.pdf"
+    ],
+    [
+      "SBOC/SBED — Guia de cuidados paliativos (2025; contexto oncológico)",
+      "https://app.sboc.org.br/wp-content/uploads/2025/11/Guia-Cuidados-Paliativos-2025-1.pdf"
+    ],
+    [
+      "Uso de analgésicos em pacientes com insuficiência renal (2014)",
+      "https://www.scielo.br/j/rdor/a/crPwjH7HnDgWGJK4PGrKqtF/?lang=pt"
+    ]
+  ]
+},
  "Ametropias": {
   "overview": "Erros refrativos decorrem de incompatibilidade entre potência óptica e comprimento axial ou diferenças de potência entre meridianos. Na infância, reconhecer alterações precocemente previne prejuízo do desenvolvimento visual.",
   "points": [
